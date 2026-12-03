@@ -1,0 +1,39 @@
+{
+ "id": "bowman20231018a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-haiku-5.5",
+ "modelo_servido": "anthropic/claude-haiku-5.5",
+ "proveedor": "Azure",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 30,
+  "rationale": "The remarks are largely ceremonial and descriptive about the Fed Listens initiative and spending composition, with only a brief reference to the goal of returning inflation to 2 percent and no clear advocacy about the direction of the policy path.",
+  "quote": "My colleagues and I are highly focused on returning inflation to 2 percent.",
+  "low_confidence": true
+ },
+ "usage": {
+  "prompt_tokens": 3303,
+  "completion_tokens": 136,
+  "total_tokens": 3439,
+  "cost": 0.0003983,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003983,
+   "upstream_inference_prompt_cost": 0.0003303,
+   "upstream_inference_completions_cost": 6.8e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:02"
+}

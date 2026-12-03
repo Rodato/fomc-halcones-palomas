@@ -1,0 +1,39 @@
+{
+ "id": "brainard20230119a",
+ "lectura": 1,
+ "modelo": "google/gemini-4-neon",
+ "modelo_servido": "google/gemini-4-neon",
+ "proveedor": "Google",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "1",
+  "mp_share": 95,
+  "rationale": "The speaker advocates moving the policy rate closer to a sufficiently restrictive level and holding it there for some time to return inflation to 2 percent, though this hawkish tilt is tempered by emphasis on policy transmission lags, cooling demand, and disinflation progress.",
+  "quote": "Even with the recent moderation, inflation remains high, and policy will need to be sufficiently restrictive for some time to make sure inflation returns to 2 percent on a sustained basis.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 5755,
+  "completion_tokens": 1382,
+  "total_tokens": 7137,
+  "cost": 0.037995,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.037995,
+   "upstream_inference_prompt_cost": 0.017265,
+   "upstream_inference_completions_cost": 0.02073
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1241,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:43"
+}

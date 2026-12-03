@@ -1,0 +1,39 @@
+{
+ "id": "bowman20230922a",
+ "lectura": 1,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "2",
+  "mp_share": 54,
+  "rationale": "The speaker supports the current pause but expects further rate hikes and a sustained period of restrictive policy to bring inflation back to 2 percent, while leaving future decisions contingent on incoming data.",
+  "quote": "I continue to expect that further rate hikes will likely be needed to return inflation to 2 percent in a timely way.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 2445,
+  "completion_tokens": 105,
+  "total_tokens": 2550,
+  "cost": 0.0045402,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1092,
+   "cache_write_tokens": 1350,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0045402,
+   "upstream_inference_prompt_cost": 0.0034902,
+   "upstream_inference_completions_cost": 0.00105
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:24"
+}

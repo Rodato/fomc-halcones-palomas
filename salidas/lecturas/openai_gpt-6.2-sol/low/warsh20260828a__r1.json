@@ -1,0 +1,39 @@
+{
+ "id": "warsh20260828a",
+ "lectura": 1,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "2",
+  "mp_share": 45,
+  "rationale": "With employment near full strength and financial conditions not broadly restrictive, the speaker prioritizes persistent above-target inflation and signals a high bar for easing without committing to a rate move.",
+  "quote": "We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 6918,
+  "completion_tokens": 98,
+  "total_tokens": 7016,
+  "cost": 0.0156527,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1092,
+   "cache_write_tokens": 5823,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0156527,
+   "upstream_inference_prompt_cost": 0.0146727,
+   "upstream_inference_completions_cost": 0.00098
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:55:44"
+}

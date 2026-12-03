@@ -1,0 +1,39 @@
+{
+ "id": "barr20250624a",
+ "lectura": 3,
+ "modelo": "x-ai/grok-4.3",
+ "modelo_servido": "x-ai/grok-4.3",
+ "proveedor": "xAI",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 35,
+  "rationale": "The speaker states that policy is 'well positioned to allow us to wait and see,' presenting inflation and employment risks as balanced and uncertain, so the stance is neutral.",
+  "quote": "Monetary policy is well positioned to allow us to wait and see how economic conditions unfold.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 2134,
+  "completion_tokens": 72,
+  "total_tokens": 2206,
+  "cost": 0.0006971,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2048,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006971,
+   "upstream_inference_prompt_cost": 0.0005171,
+   "upstream_inference_completions_cost": 0.00018
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:55:56"
+}

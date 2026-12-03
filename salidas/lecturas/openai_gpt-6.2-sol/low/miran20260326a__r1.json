@@ -1,0 +1,39 @@
+{
+ "id": "miran20260326a",
+ "lectura": 1,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "0",
+  "mp_share": 65,
+  "rationale": "The speaker favors gradual balance-sheet runoff but signals that additional rate cuts could offset its contractionary effects, implying no clear tilt toward tighter or easier overall policy.",
+  "quote": "Contractionary economic effects of balance sheet reduction can be offset with a lower federal funds rate",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 4032,
+  "completion_tokens": 95,
+  "total_tokens": 4127,
+  "cost": 0.0084077,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1092,
+   "cache_write_tokens": 2937,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0084077,
+   "upstream_inference_prompt_cost": 0.0074577,
+   "upstream_inference_completions_cost": 0.00095
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:55:40"
+}

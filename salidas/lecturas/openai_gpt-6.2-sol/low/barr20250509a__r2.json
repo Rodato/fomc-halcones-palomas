@@ -1,0 +1,39 @@
+{
+ "id": "barr20250509a",
+ "lectura": 2,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "0",
+  "mp_share": 22,
+  "rationale": "The speaker gives equal weight to tariff-driven inflation and unemployment risks and favors adjusting policy as conditions evolve without signaling a preference for tightening or easing.",
+  "quote": "monetary policy is in a good position to adjust as conditions unfold.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 7602,
+  "completion_tokens": 88,
+  "total_tokens": 7690,
+  "cost": 0.0016459,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7599,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0016459,
+   "upstream_inference_prompt_cost": 0.0007659,
+   "upstream_inference_completions_cost": 0.00088
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:20"
+}

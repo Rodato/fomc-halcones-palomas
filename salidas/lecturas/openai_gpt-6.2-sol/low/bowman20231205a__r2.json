@@ -1,0 +1,39 @@
+{
+ "id": "bowman20231205a",
+ "lectura": 2,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "The speech focuses on financial inclusion and describes past emergency lending without expressing a view on the monetary-policy stance or outlook.",
+  "quote": "greater inclusiveness in the financial system is an ongoing priority for the Federal Reserve",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 3982,
+  "completion_tokens": 84,
+  "total_tokens": 4066,
+  "cost": 0.0012439,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3979,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0012439,
+   "upstream_inference_prompt_cost": 0.0004039,
+   "upstream_inference_completions_cost": 0.00084
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:57:04"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "powell20231201a",
+ "lectura": 1,
+ "modelo": "x-ai/grok-4.3",
+ "modelo_servido": "x-ai/grok-4.3",
+ "proveedor": "xAI",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 75,
+  "rationale": "The speaker stresses that the FOMC “is strongly committed to bringing inflation down to 2 percent over time, and to keeping policy restrictive until we are confident,” with explicit readiness to “tighten policy further if it becomes appropriate,” thereby signaling a mild hawkish lean.",
+  "quote": "We are prepared to tighten policy further if it becomes appropriate to do so.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 3253,
+  "completion_tokens": 90,
+  "total_tokens": 3343,
+  "cost": 0.00308165,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00308165,
+   "upstream_inference_prompt_cost": 0.00285665,
+   "upstream_inference_completions_cost": 0.000225
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:22"
+}

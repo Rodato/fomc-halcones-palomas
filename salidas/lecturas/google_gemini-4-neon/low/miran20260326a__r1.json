@@ -1,0 +1,39 @@
+{
+ "id": "miran20260326a",
+ "lectura": 1,
+ "modelo": "google/gemini-4-neon",
+ "modelo_servido": "google/gemini-4-neon",
+ "proveedor": "Google",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "0",
+  "mp_share": 20,
+  "rationale": "The speaker advocates a gradual, long-term structural reduction in the Fed's balance sheet but explicitly states that its contractionary effects should be offset by additional federal funds rate cuts, leaving the overall monetary-policy stance neutral.",
+  "quote": "It is therefore likely that a resumption of balance sheet reduction warrants additional reductions in the federal funds rate relative to baseline projections.",
+  "low_confidence": true
+ },
+ "usage": {
+  "prompt_tokens": 4416,
+  "completion_tokens": 1114,
+  "total_tokens": 5530,
+  "cost": 0.029958,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.029958,
+   "upstream_inference_prompt_cost": 0.013248,
+   "upstream_inference_completions_cost": 0.01671
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1001,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:36"
+}

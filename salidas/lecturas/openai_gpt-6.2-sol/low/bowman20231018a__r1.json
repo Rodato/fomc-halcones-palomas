@@ -1,0 +1,39 @@
+{
+ "id": "bowman20231018a",
+ "lectura": 1,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 15,
+  "rationale": "The speaker acknowledges disinflation but emphasizes that inflation remains too high heading into the next FOMC meeting, implying a slight tilt toward restraint without endorsing a specific rate path.",
+  "quote": "Inflation has come down, but we know that it is still too high",
+  "low_confidence": true
+ },
+ "usage": {
+  "prompt_tokens": 2024,
+  "completion_tokens": 99,
+  "total_tokens": 2123,
+  "cost": 0.0034277,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1092,
+   "cache_write_tokens": 929,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0034277,
+   "upstream_inference_prompt_cost": 0.0024377,
+   "upstream_inference_completions_cost": 0.00099
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:55:47"
+}

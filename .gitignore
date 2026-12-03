@@ -1,0 +1,11 @@
+# Secretos y entorno
+.env
+.venv/
+__pycache__/
+.DS_Store
+
+# Respaldo crudo de Atlas (trae las metáforas del paper sin publicar; el texto ya va en corpus_board.jsonl)
+datos/backup_atlas_*/
+
+# Logs de corridas
+salidas/logs/

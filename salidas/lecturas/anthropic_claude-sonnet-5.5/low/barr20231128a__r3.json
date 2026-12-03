@@ -1,0 +1,39 @@
+{
+ "id": "barr20231128a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5.5",
+ "modelo_servido": "anthropic/claude-sonnet-5.5",
+ "proveedor": "Anthropic",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "The speech is entirely about the Community Reinvestment Act rule and its implications for Indian Country, with no discussion of monetary policy stance or outlook.",
+  "quote": "The modernized CRA regulation includes important updates that can benefit Indian Country by encouraging affordable housing and expanding access to credit, investment, and banking services in Native Land Areas.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 4440,
+  "completion_tokens": 147,
+  "total_tokens": 4587,
+  "cost": 0.01035,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01035,
+   "upstream_inference_prompt_cost": 0.00888,
+   "upstream_inference_completions_cost": 0.00147
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:34"
+}

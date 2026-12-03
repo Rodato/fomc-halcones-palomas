@@ -1,0 +1,39 @@
+{
+ "id": "kugler20250325a",
+ "lectura": 2,
+ "modelo": "x-ai/grok-4.3",
+ "modelo_servido": "x-ai/grok-4.3",
+ "proveedor": "xAI",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 35,
+  "rationale": "The speaker endorses holding rates steady in a restrictive stance and stresses the need to monitor incoming data and risks without signaling a preference for either further tightening or imminent easing.",
+  "quote": "I supported the Federal Open Market Committee's (FOMC) decision last week to maintain the policy rate at its current level. I see current policy as continuing to be restrictive and I judge that FOMC policy is well positioned.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 3686,
+  "completion_tokens": 98,
+  "total_tokens": 3784,
+  "cost": 0.0010893,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0010893,
+   "upstream_inference_prompt_cost": 0.0008443,
+   "upstream_inference_completions_cost": 0.000245
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:05"
+}

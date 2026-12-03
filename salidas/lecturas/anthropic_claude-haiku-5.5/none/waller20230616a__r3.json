@@ -1,0 +1,39 @@
+{
+ "id": "waller20230616a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-haiku-5.5",
+ "modelo_servido": "anthropic/claude-haiku-5.5",
+ "proveedor": "Azure",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 45,
+  "rationale": "The speaker treats financial stability as separate from monetary policy but states that, right now, the Fed's job is raising rates to fight inflation, while suggesting bank-stress tightening may reduce the need for some further tightening, a cautious restraint-leaning but open stance.",
+  "quote": "Let me state unequivocally: The Fed's job is to use monetary policy to achieve its dual mandate, and right now that means raising rates to fight inflation.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 3872,
+  "completion_tokens": 176,
+  "total_tokens": 4048,
+  "cost": 0.0004752,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004752,
+   "upstream_inference_prompt_cost": 0.0003872,
+   "upstream_inference_completions_cost": 8.8e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:26"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "cook20250106a",
+ "lectura": 3,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "1",
+  "mp_share": 35,
+  "rationale": "The speaker still expects rates to move toward neutral but favors slower cuts because inflation has been stickier and the labor market more resilient than expected.",
+  "quote": "I think we can afford to proceed more cautiously with further cuts.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 5868,
+  "completion_tokens": 71,
+  "total_tokens": 5939,
+  "cost": 0.0013025,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5865,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0013025,
+   "upstream_inference_prompt_cost": 0.0005925,
+   "upstream_inference_completions_cost": 0.00071
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:55:30"
+}

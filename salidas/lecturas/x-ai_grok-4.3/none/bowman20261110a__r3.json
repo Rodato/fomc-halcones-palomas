@@ -1,0 +1,39 @@
+{
+ "id": "bowman20261110a",
+ "lectura": 3,
+ "modelo": "x-ai/grok-4.3",
+ "modelo_servido": "x-ai/grok-4.3",
+ "proveedor": "xAI",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 85,
+  "rationale": "Vice Chair Bowman’s stance is a mild hawkish lean: she explicitly states that inflation remains above target and that “there is still work to do to bring inflation closer to 2 percent,” while treating the case for any near-term rate cuts as contingent on future data and on the evolution of AI and energy shocks.",
+  "quote": "Today, I am seeing signs that inflation pressures are persisting, while labor market conditions appear to be firming. This indicates that there is still work to do to bring inflation closer to 2 percent.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 5175,
+  "completion_tokens": 124,
+  "total_tokens": 5299,
+  "cost": 0.00140275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5120,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00140275,
+   "upstream_inference_prompt_cost": 0.00109275,
+   "upstream_inference_completions_cost": 0.00031
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:00"
+}

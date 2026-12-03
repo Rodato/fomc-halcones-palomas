@@ -1,0 +1,39 @@
+{
+ "id": "cook20260928a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-haiku-5.5",
+ "modelo_servido": "anthropic/claude-haiku-5.5",
+ "proveedor": "Anthropic",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 45,
+  "rationale": "The speaker voted for a 25bp hike, cites inflation well above target and expected AI-related and energy pressures, but emphasizes labor-market balance, resilience, and says future adjustments will depend on incoming data, a conditional mild hawkish lean.",
+  "quote": "I will consider what policy rate may be needed to continue to guide inflation down to our target.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 8295,
+  "completion_tokens": 145,
+  "total_tokens": 8440,
+  "cost": 0.000902,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000902,
+   "upstream_inference_prompt_cost": 0.0008295,
+   "upstream_inference_completions_cost": 7.25e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:17"
+}

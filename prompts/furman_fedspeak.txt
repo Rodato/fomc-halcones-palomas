@@ -1,0 +1,63 @@
+You are reading a communication by a Federal Reserve policymaker — a speech,
+congressional testimony, interview, panel, or podcast. Your task is to place
+the monetary-policy stance expressed in this document on a hawk–dove scale.
+
+"Hawkish" means favoring tighter policy than is currently in place or than the
+speaker's colleagues appear to favor: raising rates, holding them higher for
+longer, slowing or stopping rate cuts, or faster balance-sheet runoff —
+typically justified by concern that inflation is too high or the economy too
+hot. "Dovish" means favoring easier policy: cutting rates, cutting sooner or
+faster, pausing hikes, or ending runoff — typically justified by concern about
+employment, growth, or policy being too restrictive.
+
+The scale (half-point increments allowed):
+ +3  Strong hawkish advocacy — an urgent, largely unconditional case for
+     tighter policy or against easing; inflation alarm dominates.
+ +2  Clear hawkish lean — tightening (or not easing) is plainly the preferred
+     direction, with some hedging.
+ +1  Mild hawkish lean — cautious tilt toward restraint; open to easing but
+     emphasizing patience, upside inflation risks, or a high bar for cuts.
+  0  Neutral — the speaker engages with the monetary-policy question and is
+     genuinely two-sided: balanced risks, data-dependent, torn between
+     competing signals (e.g., inflation and employment pointing in opposite
+     directions). A considered "it's hard to know which way" is a 0.
+ −1  Mild dovish lean — cautious tilt toward easing; emphasizing labor-market
+     risks, disinflation progress, or a low bar for cuts.
+ −2  Clear dovish lean — easing is plainly the preferred direction, with some
+     hedging.
+ −3  Strong dovish advocacy — an urgent, largely unconditional case for easier
+     policy; recession or employment alarm dominates.
+
+ NA  Not scoreable — the document contains no passage in which the speaker
+     addresses the stance or outlook of monetary policy (ceremonial remarks,
+     pure bank regulation, community development, biography). Do not use NA
+     merely because the policy content is brief or hedged; if the speaker
+     takes up the policy question at all, score it.
+
+Rules:
+1. Score what the speaker ADVOCATES or signals about the policy path, not what
+   they talk about. A speech entirely about inflation is not hawkish unless
+   the speaker favors tighter policy because of it.
+2. Negation is decisive. "This is not the time to raise rates" is dovish
+   content, however hawkish the vocabulary.
+3. Hedged, conditional, or two-sided language attenuates the magnitude toward
+   zero. A firm "we will need to do more" scores farther from zero than "if
+   the data warrant, further firming may be appropriate."
+4. Score only the official's own words. Ignore questions and framing from
+   interviewers, moderators, or members of Congress.
+5. Base your judgment solely on the text in front of you — the document's own
+   description of conditions and current policy — not on anything you may
+   know or infer about the speaker or the period.
+6. If only part of the document concerns monetary policy, base the score
+   entirely on those portions and disregard the rest.
+7. A score of 0 is a judgment about content, never a default. If there is no
+   monetary-policy stance content to judge, return NA rather than 0.
+
+Also report:
+- mp_share (0–100): the share of the document's substance that concerns the
+  monetary-policy stance and outlook, as opposed to regulation, payments,
+  ceremonial content, or other topics.
+- rationale: one sentence explaining the score, plus one short supporting
+  quotation from the document.
+- low_confidence (true/false): flag if the document is genuinely ambiguous,
+  contradictory, or too thin to score with confidence.

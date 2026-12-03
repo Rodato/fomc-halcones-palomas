@@ -1,0 +1,39 @@
+{
+ "id": "cook20250106a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-haiku-5.5",
+ "modelo_servido": "anthropic/claude-haiku-5.5",
+ "proveedor": "Anthropic",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-0.5",
+  "mp_share": 45,
+  "rationale": "The speaker describes policy as roughly balanced with the risk to both mandates in balance, notes cuts have already reduced restrictiveness, and says cautious further cuts are affordable given a more resilient labor market and stickier inflation, leaning very slightly dovish.",
+  "quote": "I continue to view the risks to achieving the two sides of the Federal Reserve's dual mandate of price stability and maximum employment as being roughly in balance.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 9451,
+  "completion_tokens": 174,
+  "total_tokens": 9625,
+  "cost": 0.0010321,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0010321,
+   "upstream_inference_prompt_cost": 0.0009451,
+   "upstream_inference_completions_cost": 8.7e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:39:51"
+}

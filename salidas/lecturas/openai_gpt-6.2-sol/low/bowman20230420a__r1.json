@@ -1,0 +1,39 @@
+{
+ "id": "bowman20230420a",
+ "lectura": 1,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 10,
+  "rationale": "The speaker endorses higher rates as necessary to bring inflation down but does not signal whether rates should rise further or how long they should stay elevated.",
+  "quote": "the higher interest rates needed to bring inflation down",
+  "low_confidence": true
+ },
+ "usage": {
+  "prompt_tokens": 1744,
+  "completion_tokens": 86,
+  "total_tokens": 1830,
+  "cost": 0.0025977,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1092,
+   "cache_write_tokens": 649,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0025977,
+   "upstream_inference_prompt_cost": 0.0017377,
+   "upstream_inference_completions_cost": 0.00086
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:41"
+}

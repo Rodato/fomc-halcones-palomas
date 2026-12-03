@@ -1,0 +1,397 @@
+id,sp,fecha,furman_id,furman_src,furman_score,furman_na,furman_mp,titulo,titulo_furman,parecido_titulo,dudoso
+cook20230106a,cook,2023-01-06,cook_2023-01-06_inflation-supply-constrained-economy-assa,speech,1.0,False,30,Thoughts on Inflation in a Supply-Constrained Economy,Inflation supply constrained economy assa,0.74,False
+powell20230110a,powell,2023-01-10,powell_2023-01-10_riksbank-central-bank-independence,speech,,True,5,"Panel on ""Central Bank Independence and the MandateEvolving Views""",Riksbank central bank independence,0.55,False
+bowman20230110a,bowman,2023-01-10,bowman_2023-01-10_brief-remarks-on-the-economy-and-bank-supervision,speech,2.0,False,45,Brief Remarks on the Economy and Bank Supervision,Brief remarks on the economy and bank supervision,1.0,False
+brainard20230119a,brainard,2023-01-19,brainard_2023-01-19_staying-the-course-inflation,speech,0.5,False,55,Staying the Course to Bring Inflation Down,Staying the course inflation,0.8,False
+waller20230120a,waller,2023-01-20,waller_2023-01-20_cfr-mccolough-fireside-chat,fireside_chat,1.5,False,85,A Case for Cautious Optimism,Cfr mccolough fireside chat,0.15,False
+cook20230121a,cook,2023-01-21,cook_2023-01-21_remarks-delta-sigma-theta,speech,,True,0,Remarks to Delta Sigma Theta,Remarks delta sigma theta,0.94,False
+barr20230207a,barr,2023-02-07,barr_2023-02-07_banking-financial-inclusion,speech,,True,0,Remarks at the “Banking on Financial Inclusion” Conference,Banking financial inclusion,0.64,False
+waller20230208a,waller,2023-02-08,waller_2023-02-08_inflation-necessities-food-energy-shelter,speech,2.0,False,85,"The Inflation Rate for Necessities: A Look at Food, Energy and Shelter Inflation",Inflation necessities food energy shelter,0.68,False
+waller20230210a,waller,2023-02-10,waller_2023-02-10_thoughts-crypto-ecosystem,speech,,True,0,Thoughts on the Crypto Ecosystem,Thoughts crypto ecosystem,0.88,False
+bowman20230213a,bowman,2023-02-13,bowman_2023-02-13_independence-predictability-and-tailoring-in-banking-regulat,speech,2.0,False,20,"Independence, Predictability, and Tailoring in Banking Regulation and Supervision",Independence predictability and tailoring in banking regulat,0.85,False
+bowman20230215a,bowman,2023-02-15,bowman_2023-02-15_welcoming-remarks,speech,,True,0,Welcoming Remarks,Welcoming remarks,1.0,False
+cook20230216a,cook,2023-02-16,cook_2023-02-16_sadie-collective-welcome,speech,,True,0,Welcome Remarks,Sadie collective welcome,0.36,False
+jefferson20230224a,jefferson,2023-02-24,jefferson_2023-02-24_discussion-managing-disinflations,speech,1.0,False,55,"Discussion of the Paper ""Managing Disinflations"" by Stephen G. Cecchetti, Michael E. Feroli, Peter Hooper, Frederic S. Mishkin, and Kermit L. Schoenholtz",Discussion managing disinflations,0.35,False
+jefferson20230227a,jefferson,2023-02-27,jefferson_2023-02-27_recent-inflation-dual-mandate,speech,1.0,False,25,Recent Inflation and the Dual Mandate,Recent inflation dual mandate,0.88,False
+waller20230302a,waller,2023-03-02,waller_2023-03-02_february-hot-data,speech,2.0,False,95,February’s Hot Data Releases,February hot data,0.76,False
+bowman20230303a,bowman,2023-03-03,bowman_2023-03-03_panel-on-design-issues-for-central-bank-facilities-in-the-fu,speech,,True,5,Panel on “Design Issues for Central Bank Facilities in the Future”,Panel on design issues for central bank facilities in the fu,0.95,False
+barr20230309a,barr,2023-03-09,barr_2023-03-09_crypto-supervision,speech,,True,0,Supporting Innovation with Guardrails: The Federal Reserve’s Approach to Supervision and Regulation of Banks’ Crypto-related Activities,Crypto supervision,0.2,False
+bowman20230314a,bowman,2023-03-14,bowman_2023-03-14_the-innovation-imperative-modernizing-traditional-banking,speech,,True,0,The Innovation Imperative: Modernizing Traditional Banking,The innovation imperative modernizing traditional banking,0.99,False
+jefferson20230327a,jefferson,2023-03-27,jefferson_2023-03-27_implementation-transmission-monetary-policy,speech,0.5,False,15,Implementation and Transmission of Monetary Policy,Implementation transmission monetary policy,0.92,False
+barr20230329a,barr,2023-03-29,barr_2023-03-29_brief-remarks-mar-2023,speech,,True,0,Brief Remarks,Brief remarks mar 2023,0.74,False
+waller20230331a,waller,2023-03-31,waller_2023-03-31_unstable-phillips-curve,speech,0.5,False,15,The Unstable Phillips Curve,Unstable phillips curve,0.92,False
+cook20230331a,cook,2023-03-31,cook_2023-03-31_economic-outlook-midwest-econ-assoc,speech,1.0,False,65,The U.S. Economic Outlook and Monetary Policy,Economic outlook midwest econ assoc,0.6,False
+cook20230404a,cook,2023-04-04,cook_2023-04-04_exploring-careers-economics-welcome,speech,,True,0,Welcoming Remarks,Exploring careers economics welcome,0.27,False
+waller20230414a,waller,2023-04-14,waller_2023-04-14_two-tools-two-problems,speech,2.0,False,75,Financial Stabilization and Macroeconomic Stabilization: Two Tools for Two Problems,Two tools two problems,0.42,False
+bowman20230414a,bowman,2023-04-14,bowman_2023-04-14_the-consequences-of-fewer-banks-in-the-us-banking-system,speech,,True,0,The Consequences of Fewer Banks in the U.S. Banking System,The consequences of fewer banks in the US banking system,0.98,False
+bowman20230418a,bowman,2023-04-18,bowman_2023-04-18_considerations-for-a-central-bank-digital-currency,speech,,True,0,Considerations for a Central Bank Digital Currency,Considerations for a central bank digital currency,1.0,False
+waller20230420a,waller,2023-04-20,waller_2023-04-20_innovation-future-finance,speech,,True,0,Innovation and the Future of Finance,Innovation future finance,0.82,False
+bowman20230420a,bowman,2023-04-20,bowman_2023-04-20_brief-remarks,speech,0.0,False,15,Brief Remarks,Brief remarks,1.0,False
+cook20230421a,cook,2023-04-21,cook_2023-04-21_important-questions-economic-research-georgetown,speech,0.5,False,30,Important Questions for Economic Research,Important questions economic research georgetown,0.83,False
+cook20230505a,cook,2023-05-05,cook_2023-05-05_commencement-michigan-state,speech,,True,0,Commencement Address,Commencement michigan state,0.64,False
+waller20230511a,waller,2023-05-11,waller_2023-05-11_climate-change-financial-stability,speech,,True,0,Climate Change and Financial Stability,Climate change financial stability,0.94,False
+bowman20230512a,bowman,2023-05-12,bowman_2023-05-12_the-evolving-nature-of-banking-bank-culture-and-bank-runs,speech,1.5,False,15,"The Evolving Nature of Banking, Bank Culture, and Bank Runs",The evolving nature of banking bank culture and bank runs,0.98,False
+jefferson20230512a,jefferson,2023-05-12,jefferson_2023-05-12_on-assessment-current-monetary-policy,speech,1.0,False,55,On the Assessment of Current Monetary Policy,On assessment current monetary policy,0.91,False
+cook20230513a,cook,2023-05-13,cook_2023-05-13_commencement-tuskegee,speech,,True,0,Commencement Address,Commencement tuskegee,0.68,False
+cook20230515a,cook,2023-05-15,cook_2023-05-15_commencement-uc-berkeley,speech,,True,0,Commencement Address,Commencement UC berkeley,0.68,False
+jefferson20230518a,jefferson,2023-05-18,jefferson_2023-05-18_us-economic-outlook-monetary-policy-naic,speech,0.0,False,45,The U.S. Economic Outlook and Considerations for Monetary Policy,US economic outlook monetary policy naic,0.67,False
+bowman20230519a,bowman,2023-05-19,bowman_2023-05-19_considerations-for-revisions-to-the-bank-regulatory-framewor,speech,,True,0,Considerations for Revisions to the Bank Regulatory Framework,Considerations for revisions to the bank regulatory framewor,0.99,False
+waller20230524a,waller,2023-05-24,waller_2023-05-24_hike-skip-or-pause,speech,1.5,False,90,"Hike, Skip, or Pause?",Hike skip or pause,0.92,False
+jefferson20230531a,jefferson,2023-05-31,jefferson_2023-05-31_financial-stability-us-economy,speech,1.0,False,30,Financial Stability and the U.S. Economy,Financial stability US economy,0.86,False
+bowman20230531a,bowman,2023-05-31,bowman_2023-05-31_brief-remarks,speech,0.5,False,25,Brief Remarks,Brief remarks,1.0,False
+waller20230616a,waller,2023-06-16,waller_2023-06-16_financial-stability-macroeconomic-policy,speech,1.0,False,45,Financial Stability and Macroeconomic Policy,Financial stability macroeconomic policy,0.95,False
+waller20230622a,waller,2023-06-22,waller_2023-06-22_ijcb-conference-dublin,speech,,True,0,Welcoming Remarks,Ijcb conference dublin,0.21,False
+bowman20230622a,bowman,2023-06-22,bowman_2023-06-22_opening-remarks,speech,2.5,False,40,Opening Remarks,Opening remarks,1.0,False
+bowman20230625a,bowman,2023-06-25,bowman_2023-06-25_responsive-and-responsible-bank-regulation-and-supervision,speech,,True,0,Responsive and Responsible Bank Regulation and Supervision,Responsive and responsible bank regulation and supervision,1.0,False
+powell20230629a,powell,2023-06-29,powell_2023-06-29_banco-de-espana-financial-stability,speech,1.5,False,30,Financial Stability and Economic Developments,Banco de espana financial stability,0.47,False
+barr20230710a,barr,2023-07-10,barr_2023-07-10_holistic-capital-review,speech,,True,0,Holistic Capital Review,Holistic capital review,1.0,False
+waller20230713a,waller,2023-07-13,waller_2023-07-13_big-shocks-travel-fast,speech,2.0,False,80,Big Shocks Travel Fast: Why Policy Lags May Be Shorter Than You Think,Big shocks travel fast,0.48,False
+barr20230718a,barr,2023-07-18,barr_2023-07-18_fair-housing-act,speech,,True,0,Furthering the Vision of the Fair Housing Act,Fair housing act,0.52,False
+bowman20230805a,bowman,2023-08-05,bowman_2023-08-05_brief-remarks-on-the-economy-and-monetary-policy,speech,2.0,False,80,Brief Remarks on the Economy and Monetary Policy,Brief remarks on the economy and monetary policy,1.0,False
+bowman20230807a,bowman,2023-08-07,bowman_2023-08-07_welcoming-remarks,speech,1.5,False,50,Welcoming Remarks,Welcoming remarks,1.0,False
+bowman20230822a,bowman,2023-08-22,bowman_2023-08-22_welcoming-remarks,speech,,True,5,Welcoming Remarks,Welcoming remarks,1.0,False
+powell20230825a,powell,2023-08-25,powell_2023-08-25_jackson-hole-inflation-progress,speech,1.5,False,95,Inflation: Progress and the Path Ahead,Jackson hole inflation progress,0.52,False
+barr20230908a,barr,2023-09-08,barr_2023-09-08_fed-innovation,speech,,True,0,The Federal Reserve’s Role in Supporting Responsible Innovation,FED innovation,0.36,False
+bowman20230922a,bowman,2023-09-22,bowman_2023-09-22_brief-remarks-on-the-economy-and-monetary-policy,speech,2.0,False,55,Brief Remarks on the Economy and Monetary Policy,Brief remarks on the economy and monetary policy,1.0,False
+cook20230922a,cook,2023-09-22,cook_2023-09-22_generative-ai-productivity-labor-nber,speech,,True,0,"Generative AI, Productivity, the Labor Market, and Choice Behavior",Generative ai productivity labor nber,0.72,False
+bowman20230926a,bowman,2023-09-26,bowman_2023-09-26_welcoming-remarks,speech,0.5,False,5,Welcoming Remarks,Welcoming remarks,1.0,False
+bowman20230927a,bowman,2023-09-27,bowman_2023-09-27_panel-remarks,speech,,True,0,Panel Remarks,Panel remarks,1.0,False
+cook20230928a,cook,2023-09-28,cook_2023-09-28_minorities-in-banking-forum-closing,speech,,True,0,Closing Remarks,Minorities in banking forum closing,0.28,False
+powell20230928a,powell,2023-09-28,powell_2023-09-28_teacher-town-hall-welcoming,speech,,True,5,Welcoming Remarks,Teacher town hall welcoming,0.41,False
+bowman20231002a,bowman,2023-10-02,bowman_2023-10-02_brief-remarks-on-the-economy-and-bank-regulation,speech,2.0,False,40,Brief Remarks on the Economy and Bank Regulation,Brief remarks on the economy and bank regulation,1.0,False
+barr20231002a,barr,2023-10-02,barr_2023-10-02_monetary-policy-financial-stability,speech,1.0,False,25,Monetary Policy and Financial Stability,Monetary policy financial stability,0.95,False
+bowman20231004a,bowman,2023-10-04,bowman_2023-10-04_the-role-of-research-data-and-analysis-in-banking-reforms,speech,,True,0,"The Role of Research, Data, and Analysis in Banking Reforms",The role of research data and analysis in banking reforms,0.98,False
+bowman20231007a,bowman,2023-10-07,bowman_2023-10-07_brief-remarks-on-the-economy-and-insights-from-past-bank-reg,speech,2.0,False,25,Brief Remarks on the Economy and Insights from Past Bank Regulatory Reform Efforts,Brief remarks on the economy and insights from past bank reg,0.85,False
+jefferson20231009a,jefferson,2023-10-09,jefferson_2023-10-09_us-economic-outlook-monetary-policy-nabe,speech,1.0,False,65,U.S. Economic Outlook and Monetary Policy Transmission,US economic outlook monetary policy nabe,0.79,False
+barr20231009a,barr,2023-10-09,barr_2023-10-09_capital-supports-lending,speech,,True,0,Capital Supports Lending,Capital supports lending,1.0,False
+waller20231010a,waller,2023-10-10,waller_2023-10-10_monetary-policy-analysis-mccallum,speech,1.0,False,25,Monetary Policy Analysis and the Development of Federal Reserve Policymaking,Monetary policy analysis mccallum,0.55,False
+bowman20231011a,bowman,2023-10-11,bowman_2023-10-11_financial-stability-in-uncertain-times,speech,1.5,False,20,Financial Stability in Uncertain Times,Financial stability in uncertain times,1.0,False
+bowman20231017a,bowman,2023-10-17,bowman_2023-10-17_responsible-innovation-in-money-and-payments,speech,,True,0,Responsible Innovation in Money and Payments,Responsible innovation in money and payments,1.0,False
+waller20231018a,waller,2023-10-18,waller_2023-10-18_somethings-got-to-give,speech,1.0,False,95,Something’s Got to Give,Somethings got to give,0.98,False
+cook20231018a,cook,2023-10-18,cook_2023-10-18_evolution-fed-employment-mandate,speech,,True,0,The Evolution of the Federal Reserve’s Employment Mandate,Evolution FED employment mandate,0.72,False
+bowman20231018a,bowman,2023-10-18,bowman_2023-10-18_brief-remarks,speech,1.0,False,25,Brief Remarks,Brief remarks,1.0,False
+powell20231019a,powell,2023-10-19,powell_2023-10-19_economic-club-ny,speech,0.5,False,75,Opening Remarks,Economic club NY,0.26,False
+jefferson20231019a,jefferson,2023-10-19,jefferson_2023-10-19_opening-remarks-central-bank-microstructure,speech,,True,0,Opening Remarks,Opening remarks central bank microstructure,0.52,False
+barr20231019a,barr,2023-10-19,barr_2023-10-19_stress-testing-multiple-scenarios,speech,,True,0,Multiple Scenarios in Stress Testing,Stress testing multiple scenarios,0.52,False
+powell20231025a,powell,2023-10-25,powell_2023-10-25_moynihan-prize-blinder-introduction,speech,,True,0,Introductory Remarks,Moynihan prize blinder introduction,0.36,False
+waller20231026a,waller,2023-10-26,waller_2023-10-26_payments-xii-conference,speech,,True,0,Welcome Remarks,Payments xii conference,0.32,False
+barr20231027a,barr,2023-10-27,barr_2023-10-27_opening-remarks-oct-2023,speech,,True,0,Opening Remarks,Opening remarks oct 2023,0.77,False
+cook20231106a,cook,2023-11-06,cook_2023-11-06_financial-stability-resilience-duke,speech,,True,5,Financial Stability: Resilience and Challenges,Financial stability resilience duke,0.81,False
+waller20231107a,waller,2023-11-07,waller_2023-11-07_using-economic-data,speech,,True,0,Using Economic Data to Understand the Economy,Using economic data,0.59,False
+bowman20231107a,bowman,2023-11-07,bowman_2023-11-07_remarks-on-the-economy-and-bank-supervision-and-regulation,speech,1.0,False,20,Remarks on the Economy and Bank Supervision and Regulation,Remarks on the economy and bank supervision and regulation,1.0,False
+cook20231108a,cook,2023-11-08,cook_2023-11-08_financial-stability-global-connections-ireland,speech,,True,3,"Financial Stability: Resilience, Challenges, and Global Connections",Financial stability global connections ireland,0.67,False
+jefferson20231108a,jefferson,2023-11-08,jefferson_2023-11-08_research-statistics-centennial-anniversary,speech,,True,5,"Research and Statistics Centennial Anniversary: Past, Present and Future",Research statistics centennial anniversary,0.74,False
+powell20231108a,powell,2023-11-08,powell_2023-11-08_research-stats-centennial-opening,speech,,True,0,Opening Remarks,Research stats centennial opening,0.29,False
+bowman20231109a,bowman,2023-11-09,bowman_2023-11-09_remarks-on-the-economy-and-prioritization-of-bank-supervisio,speech,1.0,False,15,Remarks on the Economy and Prioritization of Bank Supervision and Regulation,Remarks on the economy and prioritization of bank supervisio,0.88,False
+powell20231109a,powell,2023-11-09,powell_2023-11-09_imf-monetary-policy-challenges,speech,1.5,False,45,Opening Remarks,IMF monetary policy challenges,0.31,False
+cook20231113a,cook,2023-11-13,cook_2023-11-13_nontraditional-data-ml-nlp-conference-welcome,speech,,True,0,Welcoming Remarks,Nontraditional data ml nlp conference welcome,0.23,False
+jefferson20231114a,jefferson,2023-11-14,jefferson_2023-11-14_elevated-economic-uncertainty,speech,0.5,False,15,Elevated Economic Uncertainty: Causes and Consequences,Elevated economic uncertainty,0.7,False
+barr20231116a,barr,2023-11-16,barr_2023-11-16_treasury-market-conference-2023,speech,,True,5,The 2023 U.S. Treasury Market Conference,Treasury market conference 2023,0.73,False
+cook20231116a,cook,2023-11-16,cook_2023-11-16_global-linkages-supply-spillovers-sf-fed,speech,0.0,False,45,"Global Linkages: Supply, Spillovers, and Common Challenges",Global linkages supply spillovers SF FED,0.71,False
+bowman20231128a,bowman,2023-11-28,bowman_2023-11-28_reflections-on-the-economy-and-monetary-policy,speech,1.5,False,75,Reflections on the Economy and Monetary Policy,Reflections on the economy and monetary policy,1.0,False
+waller20231128a,waller,2023-11-28,waller_2023-11-28_something-appears-to-be-giving,speech,0.5,False,80,Something Appears to Be Giving,Something appears to be giving,1.0,False
+barr20231128a,barr,2023-11-28,barr_2023-11-28_cra-indian-country,speech,,True,0,Serving Indian Country with the Modernized Community Reinvestment Act,Cra indian country,0.37,False
+powell20231201a,powell,2023-12-01,powell_2023-12-01_spelman-fireside-chat,fireside_chat,1.0,False,65,Opening Remarks,Spelman fireside chat,0.39,False
+barr20231201a,barr,2023-12-01,barr_2023-12-01_liquidity-risk-management,speech,,True,0,The Importance of Effective Liquidity Risk Management,Liquidity risk management,0.64,False
+bowman20231205a,bowman,2023-12-05,bowman_2023-12-05_building-a-more-inclusive-financial-system-through-collabora,speech,,True,0,Building a More Inclusive Financial System through Collaboration and Action,Building a more inclusive financial system through collabora,0.89,False
+bowman20240108a,bowman,2024-01-08,bowman_2024-01-08_new-years-resolutions-for-bank-regulatory-policymakers,speech,1.0,False,20,New Year’s Resolutions for Bank Regulatory Policymakers,New years resolutions for bank regulatory policymakers,0.99,False
+waller20240116a,waller,2024-01-16,waller_2024-01-16_almost-as-good-as-it-gets,speech,-1.0,False,80,Almost as Good as It Gets…But Will It Last?,Almost as good as it gets,0.74,False
+barr20240117a,barr,2024-01-17,barr_2024-01-17_opening-remarks-jan-2024,speech,,True,0,Opening Remarks,Opening remarks jan 2024,0.77,False
+bowman20240117a,bowman,2024-01-17,bowman_2024-01-17_the-path-forward-for-bank-capital-reform,speech,,True,0,The Path Forward for Bank Capital Reform,The path forward for bank capital reform,1.0,False
+bowman20240202a,bowman,2024-02-02,bowman_2024-02-02_the-future-of-banking,speech,1.5,False,25,The Future of Banking,The future of banking,1.0,False
+kugler20240207a,kugler,2024-02-07,kugler_2024-02-07_brookings-economic-outlook,fireside_chat,0.0,False,85,The Outlook for the Economy and Monetary Policy,Brookings economic outlook,0.25,False
+bowman20240207a,bowman,2024-02-07,bowman_2024-02-07_supporting-entrepreneurship-small-businesses,speech,,True,0,Supporting Entrepreneurship & Small Businesses,Supporting entrepreneurship small businesses,0.98,False
+bowman20240212a,bowman,2024-02-12,bowman_2024-02-12_defining-a-bank,speech,,True,0,Defining a Bank,Defining a bank,1.0,False
+bowman-starling-insights-20240213,bowman,2024-02-13,bowman_2024-02-13_accountability-for-banks-accountability-for-regulators,essay,,True,0,"Accountability for Banks, Accountability for Regulators",Accountability for banks accountability for regulators,0.99,False
+barr20240214a,barr,2024-02-14,barr_2024-02-14_monetary-policy-liquidity-risk,speech,1.0,False,30,"The Intersection of Monetary Policy, Market Functioning, and Liquidity Risk Management",Monetary policy liquidity risk,0.52,False
+bowman20240215a,bowman,2024-02-15,bowman_2024-02-15_advancing-cross-border-payments-and-financial-inclusion,speech,,True,0,Advancing Cross-Border Payments and Financial Inclusion,Advancing cross border payments and financial inclusion,0.98,False
+waller20240215a,waller,2024-02-15,waller_2024-02-15_dollar-international-role,speech,,True,0,The Dollar's International Role,Dollar international role,0.89,False
+barr20240216a,barr,2024-02-16,barr_2024-02-16_supervision-speed-force-agility,speech,,True,0,"Supervision with Speed, Force, and Agility",Supervision speed force agility,0.85,False
+cook20240222a,cook,2024-02-22,cook_2024-02-22_sources-of-uncertainty-princeton,speech,-1.0,False,30,Sources of Uncertainty in the Short Run and the Long Run,Sources of uncertainty princeton,0.64,False
+jefferson20240222a,jefferson,2024-02-22,jefferson_2024-02-22_is-this-time-different-peterson-institute,speech,0.0,False,85,Is This Time Different? Recent Monetary Policy Cycles in Retrospect,Is this time different peterson institute,0.56,False
+waller20240222a,waller,2024-02-22,waller_2024-02-22_whats-the-rush,speech,1.5,False,90,What’s the Rush?,Whats the rush,0.93,False
+barr20240227a,barr,2024-02-27,barr_2024-02-27_counterparty-credit-risk,speech,,True,0,The Importance of Counterparty Credit Risk Management,Counterparty credit risk,0.62,False
+bowman20240227a,bowman,2024-02-27,bowman_2024-02-27_reflections-on-the-economy-and-bank-regulation,speech,1.5,False,20,Reflections on the Economy and Bank Regulation,Reflections on the economy and bank regulation,1.0,False
+kugler20240301a,kugler,2024-03-01,kugler_2024-03-01_siepr-disinflation-unemployment,speech,0.0,False,25,Disinflation without a Rise in Unemployment? What Is Different This Time Around,Siepr disinflation unemployment,0.45,False
+waller20240301a,waller,2024-03-01,waller_2024-03-01_quantitative-tightening,speech,0.5,False,15,"Thoughts on Quantitative Tightening, Including Remarks on the Paper ""Quantitative Tightening around the Globe: What Have We Learned?""",Quantitative tightening,0.29,False
+bowman20240305a,bowman,2024-03-05,bowman_2024-03-05_tailoring-fidelity-to-the-rule-of-law-and-unintended-consequ,speech,,True,0,"Tailoring, Fidelity to the Rule of Law, and Unintended Consequences",Tailoring fidelity to the rule of law and unintended consequ,0.94,False
+bowman20240307a,bowman,2024-03-07,bowman_2024-03-07_reflections-on-the-economy-and-bank-regulation,speech,1.0,False,30,Reflections on the Economy and Bank Regulation,Reflections on the economy and bank regulation,1.0,False
+cook20240325a,cook,2024-03-25,cook_2024-03-25_dual-mandate-balance-risks-harvard-ec10,speech,0.5,False,25,The Dual Mandate and the Balance of Risks,Dual mandate balance risks harvard ec10,0.65,False
+waller20240327a,waller,2024-03-27,waller_2024-03-27_theres-still-no-rush,speech,1.5,False,85,There’s Still No Rush,Theres still no rush,0.98,False
+cook20240401a,cook,2024-04-01,cook_2024-04-01_hope-promise-mentors-cook-center,speech,,True,0,"Hope, Promise, and Mentors",Hope promise mentors cook center,0.69,False
+bowman20240402a,bowman,2024-04-02,bowman_2024-04-02_bank-mergers-and-acquisitions-and-de-novo-bank-formation,speech,,True,0,"Bank Mergers and Acquisitions, and De Novo Bank Formation: Implications for the Future of the Banking System",Bank mergers and acquisitions and de novo bank formation,0.68,False
+bowman20240403a,bowman,2024-04-03,bowman_2024-04-03_bank-liquidity-regulation-and-the-feds-role-as-lender-of-las,speech,,True,0,"Bank Liquidity, Regulation, and the Fed's Role as Lender of Last Resort",Bank liquidity regulation and the feds role as lender of las,0.92,False
+powell20240403a,powell,2024-04-03,powell_2024-04-03_fdic-bank-research-conference,speech,0.0,False,60,Opening Remarks,Fdic bank research conference,0.27,False
+kugler20240403a,kugler,2024-04-03,kugler_2024-04-03_weidenbaum-center-economic-outlook,speech,-0.5,False,75,The Outlook for the U.S. Economy and Monetary Policy,Weidenbaum center economic outlook,0.23,False
+kugler20240404a,kugler,2024-04-04,kugler_2024-04-04_stlouisfed-women-economics-enriching-data,speech,,True,0,Enriching Data and Analysis in Economics with Real Life Experiences,Stlouisfed women economics enriching data,0.26,False
+bowman20240405a,bowman,2024-04-05,bowman_2024-04-05_risks-and-uncertainty-in-monetary-policy-current-and-past-ch,speech,1.5,False,65,Risks and Uncertainty in Monetary Policy: Current and Past Considerations,Risks and uncertainty in monetary policy current and past ch,0.89,False
+jefferson20240416a,jefferson,2024-04-16,jefferson_2024-04-16_economic-uncertainty-evolution-monetary-policymaking,speech,1.0,False,25,Economic Uncertainty and the Evolution of Monetary Policymaking,Economic uncertainty evolution monetary policymaking,0.9,False
+bowman20240418a,bowman,2024-04-18,bowman_2024-04-18_opening-remarks,speech,,True,0,Opening Remarks,Opening remarks,1.0,False
+bowman20240503a,bowman,2024-05-03,bowman_2024-05-03_brief-remarks-on-the-economy-and-monetary-policy,speech,2.0,False,90,Brief Remarks on the Economy and Monetary Policy,Brief remarks on the economy and monetary policy,1.0,False
+cook20240504a,cook,2024-05-04,cook_2024-05-04_commencement-georgia-college,speech,,True,0,"""Oh, the Places You’ll Go and the Things You’ll Do""",Commencement georgia college,0.25,False
+cook20240508a,cook,2024-05-08,cook_2024-05-08_financial-stability-brookings,speech,,True,0,Current Assessment of Financial Stability,Financial stability brookings,0.54,False
+bowman20240510a,bowman,2024-05-10,bowman_2024-05-10_financial-stability-risks-resiliency-and-the-role-of-regulat,speech,0.5,False,10,Financial Stability Risks: Resiliency and the Role of Regulators,Financial stability risks resiliency and the role of regulat,0.97,False
+jefferson20240513a,jefferson,2024-05-13,jefferson_2024-05-13_communicating-about-monetary-policy,speech,,True,0,Communicating about Monetary Policy,Communicating about monetary policy,1.0,False
+cook20240514a,cook,2024-05-14,cook_2024-05-14_cdfi-growth-change-nyfed,speech,,True,0,Growth and Change at Community Development Financial Institutions,Cdfi growth change nyfed,0.38,False
+bowman20240515a,bowman,2024-05-15,bowman_2024-05-15_innovation-and-the-evolving-financial-landscape,speech,,True,0,Innovation and the Evolving Financial Landscape,Innovation and the evolving financial landscape,1.0,False
+waller20240517a,waller,2024-05-17,waller_2024-05-17_payments-innovation-iso,speech,,True,0,"Payments Innovation, Technical Standards, and the Federal Reserve's Roles",Payments innovation iso,0.48,False
+bowman20240517a,bowman,2024-05-17,bowman_2024-05-17_brief-remarks-on-the-economy-monetary-policy-and-bank-regula,speech,1.5,False,30,"Brief Remarks on the Economy, Monetary Policy, and Bank Regulation",Brief remarks on the economy monetary policy and bank regula,0.95,False
+kugler20240518a,kugler,2024-05-18,kugler_2024-05-18_uva-batten-commencement,speech,,True,0,"On the Road Ahead, Cherish the Detours",Uva batten commencement,0.1,False
+powell20240519a,powell,2024-05-19,powell_2024-05-19_georgetown-law-commencement,speech,,True,0,Georgetown University Law Center Commencement Address,Georgetown law commencement,0.68,False
+barr20240520a,barr,2024-05-20,barr_2024-05-20_resilient-regulatory-framework,speech,1.0,False,15,On Building a Resilient Regulatory Framework,Resilient regulatory framework,0.81,False
+jefferson20240520a,jefferson,2024-05-20,jefferson_2024-05-20_us-economic-outlook-housing-price-dynamics,speech,1.0,False,40,U.S. Economic Outlook and Housing Price Dynamics,US economic outlook housing price dynamics,0.93,False
+waller20240520a,waller,2024-05-20,waller_2024-05-20_intl-role-dollar-conference,speech,,True,0,Welcoming Remarks on the International Role of the U.S. Dollar,Intl role dollar conference,0.36,False
+waller20240521a,waller,2024-05-21,waller_2024-05-21_little-by-little-progress,speech,1.0,False,90,"Little by Little, Progress Seems to be Resuming.",Little by little progress,0.68,False
+waller20240524a,waller,2024-05-24,waller_2024-05-24_rstar-why-did-it-fall,speech,0.0,False,20,Some Thoughts on r*: Why Did It Fall and Will It Rise?,Rstar why did it fall,0.51,False
+bowman20240528a,bowman,2024-05-28,bowman_2024-05-28_the-federal-reserves-balance-sheet-as-a-monetary-policy-tool,speech,1.5,False,60,The Federal Reserve's Balance Sheet as a Monetary Policy Tool: Past Lessons and Future Considerations,The federal reserves balance sheet as a monetary policy tool,0.75,False
+cook20240607a,cook,2024-06-07,cook_2024-06-07_commencement-girls-global-academy,speech,,True,0,A New Class of Trailblazers,Commencement girls global academy,0.3,False
+cook20240614a,cook,2024-06-14,cook_2024-06-14_aeasp-50th-anniversary,speech,,True,0,Lessons from the American Economic Association Summer Program,Aeasp 50th anniversary,0.27,False
+cook20240617a,cook,2024-06-17,cook_2024-06-17_marshall-forum-us-uk,speech,,True,0,A Transformative Experience,Marshall forum US uk,0.3,False
+bowman20240617a,bowman,2024-06-17,bowman_2024-06-17_innovation-in-the-financial-system,speech,,True,0,Innovation in the Financial System,Innovation in the financial system,1.0,False
+kugler20240618a,kugler,2024-06-18,kugler_2024-06-18_peterson-institute-inflation-optimism,speech,-1.0,False,40,Some Reasons for Optimism about Inflation,Peterson institute inflation optimism,0.51,False
+waller20240624a,waller,2024-06-24,waller_2024-06-24_ijcb-conference-rome,speech,,True,0,Welcoming Remarks,Ijcb conference rome,0.32,False
+bowman20240625a,bowman,2024-06-25,bowman_2024-06-25_perspectives-on-us-monetary-policy-and-bank-capital-reform,speech,1.5,False,45,Perspectives on U.S. Monetary Policy and Bank Capital Reform,Perspectives on US monetary policy and bank capital reform,0.98,False
+cook20240625a,cook,2024-06-25,cook_2024-06-25_economic-club-new-york-balance,speech,-1.0,False,55,Moving Toward Better Balance and Implications for Monetary Policy,Economic club new york balance,0.23,False
+bowman20240625b,bowman,2024-06-25,bowman_2024-06-25_opening-remarks,speech,,True,0,Opening Remarks,Opening remarks,1.0,False
+bowman20240626a,bowman,2024-06-26,bowman_2024-06-26_the-consequences-of-bank-capital-reform,speech,1.5,False,35,The Consequences of Bank Capital Reform,The consequences of bank capital reform,1.0,False
+bowman20240627a,bowman,2024-06-27,bowman_2024-06-27_brief-remarks-on-the-economy-monetary-policy-and-bank-regula,speech,1.5,False,35,"Brief Remarks on the Economy, Monetary Policy, and Bank Regulation",Brief remarks on the economy monetary policy and bank regula,0.95,False
+bowman20240709a,bowman,2024-07-09,bowman_2024-07-09_promoting-an-inclusive-financial-system,speech,,True,0,Promoting an Inclusive Financial System,Promoting an inclusive financial system,1.0,False
+barr20240709a,barr,2024-07-09,barr_2024-07-09_financial-inclusion-past-present,speech,,True,0,"Financial Inclusion: Past, Present, and Hopes for the Future",Financial inclusion past present,0.7,False
+bowman20240710a,bowman,2024-07-10,bowman_2024-07-10_opening-remarks,speech,,True,0,Opening Remarks,Opening remarks,1.0,False
+cook20240710a,cook,2024-07-10,cook_2024-07-10_inflation-challenges-australia,speech,0.0,False,25,Common Inflation and Monetary Policy Challenges across Countries,Inflation challenges australia,0.55,False
+kugler20240716a,kugler,2024-07-16,kugler_2024-07-16_nabe-economic-measurement,speech,-1.0,False,15,The Challenges Facing Economic Measurement and Creative Solutions,Nabe economic measurement,0.49,False
+waller20240717a,waller,2024-07-17,waller_2024-07-17_getting-closer,speech,-1.5,False,80,Getting Closer,Getting closer,1.0,False
+bowman20240718a,bowman,2024-07-18,bowman_2024-07-18_liquidity-supervision-and-regulatory-reform,speech,,True,0,"Liquidity, Supervision, and Regulatory Reform",Liquidity supervision and regulatory reform,0.98,False
+bowman20240724a,bowman,2024-07-24,bowman_2024-07-24_opening-remarks,speech,,True,0,Opening Remarks,Opening remarks,1.0,False
+bowman20240810a,bowman,2024-08-10,bowman_2024-08-10_update-on-the-economic-outlook-and-perspective-on-bank-cultu,speech,1.0,False,30,"Update on the Economic Outlook, and Perspective on Bank Culture, M&A, and Liquidity",Update on the economic outlook and perspective on bank cultu,0.84,False
+waller20240819a,waller,2024-08-19,waller_2024-08-19_summer-workshop-money-banking,speech,,True,0,Opening Remarks,Summer workshop money banking,0.32,False
+bowman20240820a,bowman,2024-08-20,bowman_2024-08-20_remarks-on-the-economic-outlook-and-financial-inclusion,speech,1.0,False,40,Remarks on the Economic Outlook and Financial Inclusion,Remarks on the economic outlook and financial inclusion,1.0,False
+powell20240823a,powell,2024-08-23,powell_2024-08-23_jackson-hole-review-outlook,speech,-2.0,False,45,Review and Outlook,Jackson hole review outlook,0.62,False
+waller20240828a,waller,2024-08-28,waller_2024-08-28_interlinking-fast-payment-systems,speech,,True,0,Interlinking Fast Payment Systems,Interlinking fast payment systems,1.0,False
+waller20240906a,waller,2024-09-06,waller_2024-09-06_the-time-has-come,speech,-1.5,False,85,The Time Has Come,The time has come,1.0,False
+barr20240910a,barr,2024-09-10,barr_2024-09-10_next-steps-capital,speech,,True,0,The Next Steps on Capital,Next steps capital,0.84,False
+bowman20240910a,bowman,2024-09-10,bowman_2024-09-10_the-future-of-stress-testing-and-the-stress-capital-buffer-f,speech,,True,0,The Future of Stress Testing and the Stress Capital Buffer Framework,The future of stress testing and the stress capital buffer f,0.94,False
+bowman20240920a,bowman,2024-09-20,bowman_2024-09-20_statement-by-governor-michelle-w-bowman,written_statement,1.5,False,95,Statement by Governor Michelle W. Bowman,Statement by governor michelle w bowman,0.99,False
+bowman20240924a,bowman,2024-09-24,bowman_2024-09-24_recent-views-on-monetary-policy-and-the-economic-outlook,speech,1.5,False,90,Recent Views on Monetary Policy and the Economic Outlook,Recent views on monetary policy and the economic outlook,1.0,False
+kugler20240925a,kugler,2024-09-25,kugler_2024-09-25_harvard-kennedy-inflation-labor,speech,-1.5,False,45,How We Got Here: A Perspective on Inflation and the Labor Market,Harvard kennedy inflation labor,0.42,False
+cook20240926a,cook,2024-09-26,cook_2024-09-26_ai-workers-ohio-state,speech,-1.0,False,15,What Will Artificial Intelligence Mean for America’s Workers?,Ai workers ohio state,0.24,False
+bowman20240926a,bowman,2024-09-26,bowman_2024-09-26_recent-views-on-monetary-policy-and-the-economic-outlook,speech,1.5,False,90,Recent Views on Monetary Policy and the Economic Outlook,Recent views on monetary policy and the economic outlook,1.0,False
+barr20240926a,barr,2024-09-26,barr_2024-09-26_market-resilience-financial-stability,speech,,True,2,Supporting Market Resilience and Financial Stability,Market resilience financial stability,0.83,False
+powell20240926a,powell,2024-09-26,powell_2024-09-26_treasury-market-conference,speech,,True,5,Opening Remarks,Treasury market conference,0.29,False
+powell20240930a,powell,2024-09-30,powell_2024-09-30_economic-outlook-nabe,speech,-1.0,False,85,Economic Outlook,Economic outlook nabe,0.86,False
+bowman20240930a,bowman,2024-09-30,bowman_2024-09-30_recent-views-on-monetary-policy-and-the-economic-outlook,speech,1.5,False,95,Recent Views on Monetary Policy and the Economic Outlook,Recent views on monetary policy and the economic outlook,1.0,False
+cook20241001a,cook,2024-10-01,cook_2024-10-01_ai-big-data-productivity-atlanta-fed,speech,,True,2,"Artificial Intelligence, Big Data, and the Path Ahead for Productivity",Ai big data productivity atlanta FED,0.45,False
+bowman20241002a,bowman,2024-10-02,bowman_2024-10-02_building-a-community-banking-framework-for-the-future,speech,,True,0,Building a Community Banking Framework for the Future,Building a community banking framework for the future,1.0,False
+kugler20241008a,kugler,2024-10-08,kugler_2024-10-08_ecb-conference-global-inflation,speech,-1.0,False,20,The Global Fight Against Inflation,ECB conference global inflation,0.55,False
+jefferson20241008a,jefferson,2024-10-08,jefferson_2024-10-08_history-feds-discount-window-1913-2000,speech,-0.5,False,15,A History of the Fed's Discount Window: 19132000,History feds discount window 1913 2000,0.85,False
+jefferson20241009a,jefferson,2024-10-09,jefferson_2024-10-09_feds-discount-window-1990-present,speech,-0.5,False,15,The Fed's Discount Window: 1990 to the Present,Feds discount window 1990 present,0.84,False
+cook20241010a,cook,2024-10-10,cook_2024-10-10_entrepreneurs-innovation-participation,speech,,True,2,"Entrepreneurs, Innovation, and Participation",Entrepreneurs innovation participation,0.93,False
+bowman20241011a,bowman,2024-10-11,bowman_2024-10-11_challenges-to-the-community-banking-model,speech,,True,0,Challenges to the Community Banking Model,Challenges to the community banking model,1.0,False
+waller20241014a,waller,2024-10-14,waller_2024-10-14_policy-rules-fomc,speech,1.0,False,65,Thoughts on the Economy and Policy Rules at the Federal Open Market Committee,Policy rules fomc,0.34,False
+waller20241018a,waller,2024-10-18,waller_2024-10-18_centralized-decentralized-finance,speech,,True,0,Centralized and Decentralized Finance: Substitutes or Complements?,Centralized decentralized finance,0.67,False
+bowman20241023a,bowman,2024-10-23,bowman_2024-10-23_opening-remarks,speech,,True,0,Opening Remarks,Opening remarks,1.0,False
+waller20241112a,waller,2024-11-12,waller_2024-11-12_private-sector-fed-payments,speech,,True,0,What Roles Should the Private Sector and the Federal Reserve Play in Payments?,Private sector FED payments,0.51,False
+powell20241114a,powell,2024-11-14,powell_2024-11-14_economic-outlook-dallas,speech,0.5,False,75,Economic Outlook,Economic outlook dallas,0.82,False
+kugler20241114a,kugler,2024-11-14,kugler_2024-11-14_lacea-central-bank-independence,speech,-0.5,False,10,Central Bank Independence and the Conduct of Monetary Policy,Lacea central bank independence,0.55,False
+bowman20241120a,bowman,2024-11-20,bowman_2024-11-20_approaching-policymaking-pragmatically,speech,1.5,False,45,Approaching Policymaking Pragmatically,Approaching policymaking pragmatically,1.0,False
+cook20241120a,cook,2024-11-20,cook_2024-11-20_economic-outlook-uva,speech,-1.0,False,45,Economic Outlook,Economic outlook uva,0.89,False
+bowman20241122a,bowman,2024-11-22,bowman_2024-11-22_artificial-intelligence-in-the-financial-system,speech,,True,2,Artificial Intelligence in the Financial System,Artificial intelligence in the financial system,1.0,False
+waller20241202a,waller,2024-12-02,waller_2024-12-02_cut-or-skip,speech,-1.0,False,95,Cut or Skip?,Cut or skip,0.96,False
+kugler20241203a,kugler,2024-12-03,kugler_2024-12-03_detroit-economic-club-year-review,speech,-0.5,False,25,A Year in Review: A Tale of Two Supply Shocks,Detroit economic club year review,0.31,False
+cook20250106a,cook,2025-01-06,cook_2025-01-06_economy-financial-stability-umich-law,speech,1.0,False,30,An Assessment of the Economy and Financial Stability,Economy financial stability umich law,0.61,False
+waller20250108a,waller,2025-01-08,waller_2025-01-08_challenges-central-bankers-oecd,speech,-1.0,False,30,Challenges Facing Central Bankers,Challenges central bankers oecd,0.81,False
+bowman20250109a,bowman,2025-01-09,bowman_2025-01-09_reflections-on-2024-monetary-policy-economic-performance-and,speech,1.5,False,45,"Reflections on 2024: Monetary Policy, Economic Performance, and Lessons for Banking Regulation",Reflections on 2024 monetary policy economic performance and,0.78,False
+bowman20250131a,bowman,2025-01-31,bowman_2025-01-31_brief-remarks-on-the-economy-and-perspective-on-mutual-and-c,speech,1.0,False,30,"Brief Remarks on the Economy, and Perspective on Mutual and Community Banks",Brief remarks on the economy and perspective on mutual and c,0.89,False
+jefferson20250204a,jefferson,2025-02-04,jefferson_2025-02-04_us-economic-outlook-monetary-policy-lafayette,speech,0.5,False,55,U.S. Economic Outlook and Monetary Policy,US economic outlook monetary policy lafayette,0.81,False
+jefferson20250205a,jefferson,2025-02-05,jefferson_2025-02-05_non-inflationary-expansions-shared-prosperity,speech,0.0,False,10,Do Non-inflationary Economic Expansions Promote Shared Prosperity? Evidence from the U.S. Labor Market,Non inflationary expansions shared prosperity,0.6,False
+kugler20250207a,kugler,2025-02-07,kugler_2025-02-07_hoover-capitalism-freedom-podcast,podcast,0.5,False,75,Entrepreneurship and Aggregate Productivity,Hoover capitalism freedom podcast,0.32,False
+waller20250212a,waller,2025-02-12,waller_2025-02-12_stablecoin-market,speech,,True,0,Reflections on a Maturing Stablecoin Market,Stablecoin market,0.57,False
+waller20250217a,waller,2025-02-17,waller_2025-02-17_disinflation-progress-unsw,speech,1.0,False,85,Disinflation Progress Uneven but Still on Track Rates Cuts on Track as Well,Disinflation progress unsw,0.51,False
+bowman20250217a,bowman,2025-02-17,bowman_2025-02-17_brief-remarks-on-the-economy-and-accountability-in-supervisi,speech,1.0,False,25,"Brief Remarks on the Economy and Accountability in Supervision, Applications, and Regulation",Brief remarks on the economy and accountability in supervisi,0.79,False
+barr20250218a,barr,2025-02-18,barr_2025-02-18_ai-hypothetical-scenarios-cfr,speech,,True,0,Artificial Intelligence: Hypothetical Scenarios for the Future,Ai hypothetical scenarios cfr,0.62,False
+jefferson20250219a,jefferson,2025-02-19,jefferson_2025-02-19_how-healthy-us-households-balance-sheets,speech,1.0,False,15,How Healthy are U.S. Households Balance Sheets?,How healthy US households balance sheets,0.91,False
+kugler20250220a,kugler,2025-02-20,kugler_2025-02-20_georgetown-whittington-phillips-curve,speech,0.5,False,15,Navigating Inflation Waves: A Phillips Curve Perspective,Georgetown whittington phillips curve,0.52,False
+barr20250220a,barr,2025-02-20,barr_2025-02-20_risks-challenges-bank-regulation,speech,,True,0,Risks and Challenges for Bank Regulation and Supervision,Risks challenges bank regulation,0.73,False
+jefferson20250221a,jefferson,2025-02-21,jefferson_2025-02-21_textual-analysis-central-bank-communications,speech,,True,0,Reading between the Lines? Textual Analysis of Central Bank Communications,Textual analysis central bank communications,0.75,False
+barr20250225a,barr,2025-02-25,barr_2025-02-25_managing-financial-crises,speech,,True,0,Managing Financial Crises,Managing financial crises,1.0,False
+barr20250227a,barr,2025-02-27,barr_2025-02-27_novel-activities-program,speech,,True,0,Promoting Responsible Innovation through the Novel Activities Program,Novel activities program,0.52,False
+bowman20250227a,bowman,2025-02-27,bowman_2025-02-27_community-banking,speech,,True,0,Community Banking,Community banking,1.0,False
+powell20250307a,powell,2025-03-07,powell_2025-03-07_economic-outlook-march-2025,speech,0.0,False,55,Economic Outlook,Economic outlook march 2025,0.74,False
+bowman20250307a,bowman,2025-03-07,bowman_2025-03-07_remarks-on-monetary-policy-transmission-to-real-activity-at,speech,0.5,False,15,"Remarks on ""Monetary Policy Transmission to Real Activity"" and the Recent Experience",Remarks on monetary policy transmission to real activity at,0.83,False
+kugler20250307a,kugler,2025-03-07,kugler_2025-03-07_banco-de-portugal-labor-markets,speech,1.0,False,25,The Rebalancing of Labor Markets across the World,Banco de portugal labor markets,0.47,False
+waller20250321a,waller,2025-03-21,waller_2025-03-21_statement-fomc-march,written_statement,1.0,False,90,Statement by Governor Christopher J. Waller,Statement fomc march,0.44,False
+barr20250324a,barr,2025-03-24,barr_2025-03-24_small-businesses-potential,speech,,True,0,Helping Small Businesses Reach Their Potential,Small businesses potential,0.72,False
+kugler20250325a,kugler,2025-03-25,kugler_2025-03-25_ushcc-latinos-entrepreneurship,speech,0.5,False,25,"Latinos, Entrepreneurs, and the U.S. Economy",Ushcc latinos entrepreneurship,0.59,False
+kugler20250402a,kugler,2025-04-02,kugler_2025-04-02_princeton-inflation-expectations,speech,1.0,False,25,Inflation Expectations and Monetary Policymaking,Princeton inflation expectations,0.55,False
+jefferson20250403a,jefferson,2025-04-03,jefferson_2025-04-03_us-economic-outlook-central-bank-communications,speech,0.5,False,35,U.S. Economic Outlook and Central Bank Communications,US economic outlook central bank communications,0.94,False
+cook20250403a,cook,2025-04-03,cook_2025-04-03_economic-outlook-mckay-lecture-pittsburgh,speech,0.0,False,55,The Economic Outlook and Path of Policy,Economic outlook mckay lecture pittsburgh,0.55,False
+barr20250404a,barr,2025-04-04,barr_2025-04-04_ai-fintechs-banks,speech,,True,0,"AI, Fintechs, and Banks",Ai fintechs banks,0.85,False
+powell20250404a,powell,2025-04-04,powell_2025-04-04_economic-outlook-sabew,speech,0.5,False,75,Economic Outlook,Economic outlook sabew,0.84,False
+kugler20250407a,kugler,2025-04-07,kugler_2025-04-07_harvard-ec10-phillips-curve,speech,,True,5,Inflation Dynamics and the Phillips Curve,Harvard ec10 phillips curve,0.59,False
+waller20250414a,waller,2025-04-14,waller_2025-04-14_tale-of-two-outlooks,speech,-1.0,False,75,A Tale of Two Outlooks,Tale of two outlooks,0.95,False
+cook20250415a,cook,2025-04-15,cook_2025-04-15_distinguished-alumna-cal-alumni,speech,,True,0,2025 Distinguished Alumna Award Acceptance Remarks,Distinguished alumna cal alumni,0.62,False
+powell20250416a,powell,2025-04-16,powell_2025-04-16_economic-club-chicago,speech,0.5,False,75,Economic Outlook,Economic club chicago,0.54,False
+barr20250417a,barr,2025-04-17,barr_2025-04-17_deepfakes-ai-cybersecurity,speech,,True,0,Deepfakes and the AI Arms Race in Bank Cybersecurity,Deepfakes ai cybersecurity,0.67,False
+jefferson20250422a,jefferson,2025-04-22,jefferson_2025-04-22_economic-mobility-dual-mandate,speech,,True,0,Economic Mobility and the Dual Mandate,Economic mobility dual mandate,0.88,False
+kugler20250422a,kugler,2025-04-22,kugler_2025-04-22_minnesota-monetary-transmission,speech,1.0,False,30,Transmission of Monetary Policy,Minnesota monetary transmission,0.39,False
+waller20250423a,waller,2025-04-23,waller_2025-04-23_fed-listens-st-louis,speech,,True,5,Welcoming Remarks,FED listens st louis,0.27,False
+cook20250503a,cook,2025-05-03,cook_2025-05-03_commencement-michigan-state-2025,speech,,True,0,Four Guides for the Journey Ahead,Commencement michigan state 2025,0.22,False
+waller20250509a,waller,2025-05-09,waller_2025-05-09_thank-you-john-hoover,speech,,True,0,"Thank You, John",Thank you john hoover,0.78,False
+kugler20250509a,kugler,2025-05-09,kugler_2025-05-09_reykjavik-maximum-employment,speech,0.0,False,10,Assessing Maximum Employment,Reykjavik maximum employment,0.75,False
+cook20250509a,cook,2025-05-09,cook_2025-05-09_productivity-dynamics-hoover-institution,speech,1.0,False,40,Opening Remarks on Productivity Dynamics,Productivity dynamics hoover institution,0.53,False
+barr20250509a,barr,2025-05-09,barr_2025-05-09_ai-labor-market,speech,0.0,False,15,Artificial Intelligence and the Labor Market: A Scenario-Based Approach,Ai labor market,0.35,False
+kugler20250512a,kugler,2025-05-12,kugler_2025-05-12_nabe-central-bank-ireland-outlook,speech,0.5,False,45,Economic Outlook,Nabe central bank ireland outlook,0.49,False
+waller20250514a,waller,2025-05-14,waller_2025-05-14_role-economic-research-central-banking,speech,,True,0,The Role of Economic Research in Central Banking,Role economic research central banking,0.88,False
+jefferson20250514a,jefferson,2025-05-14,jefferson_2025-05-14_economic-outlook-ny-fed-directors,speech,0.0,False,45,Economic Outlook,Economic outlook NY FED directors,0.65,False
+powell20250515a,powell,2025-05-15,powell_2025-05-15_laubach-research-conference,speech,0.0,False,15,Opening Remarks,Laubach research conference,0.24,False
+barr20250515a,barr,2025-05-15,barr_2025-05-15_opening-remarks-may-2025,speech,0.0,False,15,Opening Remarks,Opening remarks may 2025,0.77,False
+jefferson20250519a,jefferson,2025-05-19,jefferson_2025-05-19_liquidity-facilities-purposes-functions,speech,,True,0,Liquidity Facilities: Purposes and Functions,Liquidity facilities purposes functions,0.94,False
+kugler20250520a,kugler,2025-05-20,kugler_2025-05-20_uc-berkeley-commencement,speech,,True,0,Commencement Remarks,UC berkeley commencement,0.55,False
+cook20250523a,cook,2025-05-23,cook_2025-05-23_financial-stability-women-in-macro,speech,,True,0,A View on Financial Stability,Financial stability women in macro,0.6,False
+powell20250525a,powell,2025-05-25,powell_2025-05-25_princeton-baccalaureate,speech,,True,0,Baccalaureate Remarks,Princeton baccalaureate,0.59,False
+kugler20250529a,kugler,2025-05-29,kugler_2025-05-29_macro-finance-workshop-opening,speech,,True,5,Opening Remarks,Macro finance workshop opening,0.31,False
+waller20250601a,waller,2025-06-01,waller_2025-06-01_tariffs-three-is-inflation,speech,-1.0,False,85,"The Effects of Tariffs on the Three I’s: Inflation, Inflation Persistence, and Inflation Expectations",Tariffs three is inflation,0.41,False
+powell20250602a,powell,2025-06-02,powell_2025-06-02_division-international-finance-75th,speech,,True,0,Opening Remarks,Division international finance 75th,0.24,False
+cook20250603a,cook,2025-06-03,cook_2025-06-03_cfr-mccolough-fireside-chat,fireside_chat,0.0,False,55,Economic Outlook,Cfr mccolough fireside chat,0.23,False
+kugler20250605a,kugler,2025-06-05,kugler_2025-06-05_economic-club-ny-outlook,speech,1.0,False,75,The Economic Outlook and Appropriate Monetary Policy,Economic club NY outlook,0.42,False
+bowman20250606a,bowman,2025-06-06,bowman_2025-06-06_taking-a-fresh-look-at-supervision-and-regulation,speech,,True,0,Taking a Fresh Look at Supervision and Regulation,Taking a fresh look at supervision and regulation,1.0,False
+kugler20250623a,kugler,2025-06-23,kugler_2025-06-23_fed-listens-ny-welcoming,speech,,True,5,Welcoming Remarks,FED listens NY welcoming,0.44,False
+waller20250623a,waller,2025-06-23,waller_2025-06-23_ijcb-conference-prague,speech,,True,0,Welcoming Remarks,Ijcb conference prague,0.31,False
+bowman20250623a,bowman,2025-06-23,bowman_2025-06-23_unintended-policy-shifts-and-unexpected-consequences,speech,-1.5,False,30,Unintended Policy Shifts and Unexpected Consequences,Unintended policy shifts and unexpected consequences,1.0,False
+barr20250624a,barr,2025-06-24,barr_2025-06-24_opening-remarks-jun-2025,speech,0.0,False,40,Opening Remarks,Opening remarks jun 2025,0.77,False
+barr20250626a,barr,2025-06-26,barr_2025-06-26_community-development-fed,speech,0.0,False,15,Community Development at the Federal Reserve,Community development FED,0.72,False
+waller20250710a,waller,2025-07-10,waller_2025-07-10_demystifying-balance-sheet,speech,0.5,False,15,Demystifying the Federal Reserve's Balance Sheet,Demystifying balance sheet,0.7,False
+barr20250715a,barr,2025-07-15,barr_2025-07-15_expanding-financial-inclusion,speech,,True,0,Expanding Financial Inclusion,Expanding financial inclusion,1.0,False
+bowman20250715a,bowman,2025-07-15,bowman_2025-07-15_welcoming-remarks,speech,,True,0,Welcoming Remarks,Welcoming remarks,1.0,False
+barr20250716a,barr,2025-07-16,barr_2025-07-16_brookings-booms-busts-fireside-chat,fireside_chat,0.0,False,15,Booms and Busts and the Regulatory Cycle,Brookings booms busts fireside chat,0.45,False
+waller20250717a,waller,2025-07-17,waller_2025-07-17_case-for-cutting-now,speech,-3.0,False,95,The Case for Cutting Now,Case for cutting now,0.91,False
+kugler20250717a,kugler,2025-07-17,kugler_2025-07-17_housing-partnership-network-outlook,speech,1.5,False,25,A View of the Housing Market and U.S. Economic Outlook,Housing partnership network outlook,0.47,False
+cook20250717a,cook,2025-07-17,cook_2025-07-17_ai-fed-policymaker-view-nber,speech,0.0,False,15,AI: A Fed Policymaker's View,Ai FED policymaker view nber,0.82,False
+powell20250722a,powell,2025-07-22,powell_2025-07-22_capital-framework-conference,speech,,True,0,Opening Remarks,Capital framework conference,0.19,False
+waller20250801a,waller,2025-08-01,waller_2025-08-01_statement-fomc-august,written_statement,-2.5,False,98,Statement by Governor Christopher J. Waller,Statement fomc august,0.44,False
+bowman20250801a,bowman,2025-08-01,bowman_2025-08-01_statement-by-vice-chair-for-supervision-michelle-w-bowman,written_statement,-2.5,False,95,Statement by Vice Chair for Supervision Michelle W. Bowman,Statement by vice chair for supervision michelle w bowman,0.99,False
+bowman20250809a,bowman,2025-08-09,bowman_2025-08-09_thoughts-on-the-economy-and-community-bank-capital,speech,-2.5,False,40,Thoughts on the Economy and Community Bank Capital,Thoughts on the economy and community bank capital,1.0,False
+bowman20250819a,bowman,2025-08-19,bowman_2025-08-19_embracing-innovation,speech,,True,0,Embracing Innovation,Embracing innovation,1.0,False
+waller20250820a,waller,2025-08-20,waller_2025-08-20_technological-advancements-payments,speech,,True,0,Technological Advancements in Payments,Technological advancements payments,0.96,False
+powell20250822a,powell,2025-08-22,powell_2025-08-22_jackson-hole-framework-review,speech,-1.0,False,65,Monetary Policy and the Fed’s Framework Review,Jackson hole framework review,0.61,False
+waller20250828a,waller,2025-08-28,waller_2025-08-28_lets-get-on-with-it,speech,-2.5,False,90,Let’s Get On with It,Lets get on with it,0.97,False
+miran20250922a,miran,2025-09-22,miran_2025-09-22_economic-club-new-york,speech,-2.5,False,95,Nonmonetary Forces and Appropriate Monetary Policy,Economic club new york,0.22,False
+bowman20250923a,bowman,2025-09-23,bowman_2025-09-23_views-on-the-economy-and-monetary-policy,speech,-2.5,False,85,Views on the Economy and Monetary Policy,Views on the economy and monetary policy,1.0,False
+powell20250923a,powell,2025-09-23,powell_2025-09-23_economic-outlook-providence,speech,-1.0,False,55,Economic Outlook,Economic outlook providence,0.74,False
+barr20250925a,barr,2025-09-25,barr_2025-09-25_stress-testing-dynamism-credibility,speech,,True,0,Preserving the Dynamism and Credibility of Stress Testing ,Stress testing dynamism credibility,0.32,False
+bowman20250926a,bowman,2025-09-26,bowman_2025-09-26_thoughts-on-monetary-policy-decisionmaking-and-challenges-ah,speech,-2.0,False,55,Thoughts on Monetary Policy Decisionmaking and Challenges Ahead,Thoughts on monetary policy decisionmaking and challenges ah,0.98,False
+waller20250929a,waller,2025-09-29,waller_2025-09-29_next-frontier-payments,speech,,True,0,The Next Frontier of Payments Innovation,Next frontier payments,0.71,False
+jefferson20250930a,jefferson,2025-09-30,jefferson_2025-09-30_monetary-policy-frameworks-us-economic-outlook,speech,-1.0,False,45,Monetary Policy Frameworks and the U.S. Economic Outlook,Monetary policy frameworks US economic outlook,0.9,False
+jefferson20251003a,jefferson,2025-10-03,jefferson_2025-10-03_economic-outlook-monetary-policy-framework-drexel,speech,-1.0,False,55,Economic Outlook and the Fed’s Monetary Policy Framework,Economic outlook monetary policy framework drexel,0.8,False
+bowman20251007a,bowman,2025-10-07,bowman_2025-10-07_welcome-remarks,speech,,True,0,Welcome Remarks,Welcome remarks,1.0,False
+barr20251008a,barr,2025-10-08,barr_2025-10-08_community-banking-cornerstone,speech,,True,0,Community Banking: The Cornerstone of Building Communities,Community banking cornerstone,0.67,False
+barr20251008b,barr,2025-10-08,barr_2025-10-08_economic-data-indian-country,speech,,True,2,Economic Data and Research in Indian Country,Economic data indian country,0.78,False
+bowman20251009b,bowman,2025-10-09,bowman_2025-10-09_community-banking-looking-toward-the-future,speech,,True,0,Community Banking: Looking Toward the Future,Community banking looking toward the future,0.99,False
+barr20251009a,barr,2025-10-09,barr_2025-10-09_economic-outlook-monetary-policy,speech,0.5,False,85,The Economic Outlook and Monetary Policy,Economic outlook monetary policy,0.89,False
+powell20251009a,powell,2025-10-09,powell_2025-10-09_community-bank-conference,speech,,True,0,Welcoming Remarks,Community bank conference,0.38,False
+bowman20251009a,bowman,2025-10-09,bowman_2025-10-09_opening-remarks,speech,,True,0,Opening Remarks,Opening remarks,1.0,False
+powell20251014a,powell,2025-10-14,powell_2025-10-14_understanding-feds-balance-sheet,speech,-1.0,False,25,Understanding the Fed’s Balance Sheet,Understanding feds balance sheet,0.93,False
+waller20251015a,waller,2025-10-15,waller_2025-10-15_innovation-speed-ai,speech,,True,2,Innovation at the Speed of AI,Innovation speed ai,0.79,False
+bowman20251016a,bowman,2025-10-16,bowman_2025-10-16_welcome-remarks,speech,,True,0,Welcome Remarks,Welcome remarks,1.0,False
+waller20251016a,waller,2025-10-16,waller_2025-10-16_cutting-rates-conflicting-data-cfr,speech,-1.5,False,90,Cutting Rates in the Face of Conflicting Data,Cutting rates conflicting data cfr,0.76,False
+barr20251016a,barr,2025-10-16,barr_2025-10-16_payment-technologies,speech,,True,0,Exploring the Possibilities and Risks of New Payment Technologies,Payment technologies,0.47,False
+waller20251021a,waller,2025-10-21,waller_2025-10-21_embracing-new-technologies-payments,speech,,True,0,Embracing New Technologies and Players in Payments,Embracing new technologies payments,0.82,False
+barr20251022a,barr,2025-10-22,barr_2025-10-22_brief-remarks-oct-2025a,speech,,True,0,Brief Remarks,Brief remarks oct 2025a,0.72,False
+barr20251022b,barr,2025-10-22,barr_2025-10-22_brief-remarks-oct-2025b,speech,,True,0,Brief Remarks,Brief remarks oct 2025b,0.72,False
+barr20251023a,barr,2025-10-23,barr_2025-10-23_new-markets-tax-credit,speech,,True,0, Supporting Investment in Communities: The First 25 Years of the New Markets Tax Credit ,New markets tax credit,0.4,False
+bowman20251030a,bowman,2025-10-30,bowman_2025-10-30_opening-remarks,speech,,True,0,Opening Remarks,Opening remarks,1.0,False
+cook20251103a,cook,2025-11-03,cook_2025-11-03_brookings-fireside-chat-economic-outlook,fireside_chat,-1.0,False,65,The Economic Outlook and Monetary Policy,Brookings fireside chat economic outlook,0.45,False
+jefferson20251107a,jefferson,2025-11-07,jefferson_2025-11-07_ai-and-economy,speech,-1.0,False,25,AI and the Economy,Ai and economy,0.88,False
+miran20251107a,miran,2025-11-07,miran_2025-11-07_stablecoin-glut,speech,-1.0,False,40,A Global Stablecoin Glut: Implications for Monetary Policy,Stablecoin glut,0.41,False
+barr20251111a,barr,2025-11-11,barr_2025-11-11_ai-central-banking,speech,,True,0,AI and Central Banking,Ai central banking,0.9,False
+jefferson20251117a,jefferson,2025-11-17,jefferson_2025-11-17_economic-outlook-monetary-policy-kc-fed,speech,-1.0,False,65,Economic Outlook and Monetary Policy,Economic outlook monetary policy kc FED,0.85,False
+waller20251117a,waller,2025-11-17,waller_2025-11-17_case-continuing-rate-cuts,speech,-2.5,False,90,The Case for Continuing Rate Cuts,Case continuing rate cuts,0.86,False
+barr20251118a,barr,2025-11-18,barr_2025-11-18_strong-effective-banking-supervision,speech,,True,0,"The Case for Strong, Effective Banking Supervision",Strong effective banking supervision,0.84,False
+miran20251119a,miran,2025-11-19,miran_2025-11-19_regulatory-dominance-balance-sheet,speech,0.0,False,15,Regulatory Dominance of the Federal Reserve’s Balance Sheet,Regulatory dominance balance sheet,0.73,False
+cook20251120a,cook,2025-11-20,cook_2025-11-20_georgetown-psaros-fireside-chat,fireside_chat,,True,2,A Policymaker’s View of Financial Stability,Georgetown psaros fireside chat,0.24,False
+jefferson20251121a,jefferson,2025-11-21,jefferson_2025-11-21_ai-economy-financial-stability,speech,0.0,False,10,"AI, the Economy, and Financial Stability",Ai economy financial stability,0.86,False
+barr20251121a,barr,2025-11-21,barr_2025-11-21_welcoming-remarks-nov-2025,speech,,True,5,Welcoming Remarks ,Welcoming remarks nov 2025,0.82,False
+powell20251201a,powell,2025-12-01,powell_2025-12-01_shultz-memorial-lecture,speech,,True,0,Opening Remarks,Shultz memorial lecture,0.21,False
+miran20251215a,miran,2025-12-15,miran_2025-12-15_inflation-outlook-columbia,speech,-2.0,False,85,The Inflation Outlook,Inflation outlook columbia,0.72,False
+bowman20260107a,bowman,2026-01-07,bowman_2026-01-07_modernizing-supervision-and-regulation-2025-and-the-path-ahe,speech,,True,0,Modernizing Supervision and Regulation: 2025 and the Path Ahead,Modernizing supervision and regulation 2025 and the path ahe,0.98,False
+powell20260111a,powell,2026-01-11,powell_2026-01-11_statement-doj-subpoenas,speech,0.0,False,5,Statement from Federal Reserve Chair Jerome H. Powell,Statement doj subpoenas,0.42,False
+miran20260114a,miran,2026-01-14,miran_2026-01-14_regulations-supply-side-delphi,speech,-2.0,False,45,"Regulations, the Supply Side, and Monetary Policy",Regulations supply side delphi,0.71,False
+jefferson20260116a,jefferson,2026-01-16,jefferson_2026-01-16_economic-outlook-monetary-policy-implementation,speech,0.0,False,45,Economic Outlook and Monetary Policy Implementation,Economic outlook monetary policy implementation,0.96,False
+bowman20260116a,bowman,2026-01-16,bowman_2026-01-16_outlook-for-the-economy-and-monetary-policy,speech,-2.0,False,75,Outlook for the Economy and Monetary Policy,Outlook for the economy and monetary policy,1.0,False
+bowman20260130a,bowman,2026-01-30,bowman_2026-01-30_outlook-for-the-economy-and-monetary-policy,speech,-1.5,False,85,Outlook for the Economy and Monetary Policy,Outlook for the economy and monetary policy,1.0,False
+waller20260130a,waller,2026-01-30,waller_2026-01-30_statement-january-dissent,written_statement,-2.5,False,95,Statement by Governor Christopher J. Waller,Statement january dissent,0.44,False
+cook20260204a,cook,2026-02-04,cook_2026-02-04_economic-outlook-economic-club-miami,speech,1.5,False,55,Economic Outlook,Economic outlook economic club miami,0.62,False
+jefferson20260206a,jefferson,2026-02-06,jefferson_2026-02-06_brookings-hutchins-fireside-chat,fireside_chat,0.0,False,75,Economic Outlook and Supply-Side (Dis)Inflation Dynamics,Brookings hutchins fireside chat,0.3,False
+bowman20260216a,bowman,2026-02-16,bowman_2026-02-16_revitalizing-bank-mortgage-lending-one-step-with-basel,speech,,True,0,"Revitalizing Bank Mortgage Lending, One Step with Basel",Revitalizing bank mortgage lending one step with basel,0.99,False
+barr20260217a,barr,2026-02-17,barr_2026-02-17_ai-labor-market-economy,speech,1.0,False,15,What Will Artificial Intelligence Mean for the Labor Market and the Economy?,Ai labor market economy,0.46,False
+bowman20260219a,bowman,2026-02-19,bowman_2026-02-19_opening-remarks,speech,,True,0,Opening Remarks,Opening remarks,1.0,False
+waller20260223a,waller,2026-02-23,waller_2026-02-23_labor-market-data-signal-noise,speech,-1.0,False,90,Labor Market Data: Signal or Noise?,Labor market data signal noise,0.92,False
+waller20260224a,waller,2026-02-24,waller_2026-02-24_operationalizing-ai-fed,speech,,True,0,Operationalizing AI at the Federal Reserve,Operationalizing ai FED,0.71,False
+cook20260224a,cook,2026-02-24,cook_2026-02-24_ai-productivity-nabe-policy-conference,speech,0.0,False,25,Opening Remarks for the “AI and Productivity across the Economy” Panel,Ai productivity nabe policy conference,0.44,False
+bowman20260303a,bowman,2026-03-03,bowman_2026-03-03_liquidity-resiliency-financial-stability-and-the-role-of-the,speech,,True,0,"Liquidity Resiliency, Financial Stability, and the Role of the Federal Reserve",Liquidity resiliency financial stability and the role of the,0.87,False
+bowman20260312a,bowman,2026-03-12,bowman_2026-03-12_cato-institute-fireside-chat,fireside_chat,,True,0,Capital Rules for the Real Economy,Cato institute fireside chat,0.35,False
+powell20260321a,powell,2026-03-21,powell_2026-03-21_volcker-award-acceptance,speech,,True,0,Acceptance Remarks,Volcker award acceptance,0.48,False
+barr20260324a,barr,2026-03-24,barr_2026-03-24_community-development-public-private,speech,1.0,False,10,Developing Communities through Public-private Partnerships,Community development public private,0.51,False
+cook20260326a,cook,2026-03-26,cook_2026-03-26_yale-financial-stability-fireside-chat,fireside_chat,1.0,False,15,Reflections on Financial Stability,Yale financial stability fireside chat,0.61,False
+jefferson20260326a,jefferson,2026-03-26,jefferson_2026-03-26_dallas-fed-global-perspectives-fireside-chat,fireside_chat,0.0,False,45,Economic Outlook and Energy Effects,Dallas FED global perspectives fireside chat,0.28,False
+miran20260326a,miran,2026-03-26,miran_2026-03-26_balance-sheet-economic-club-miami,speech,0.5,False,30,Prospects for Shrinking the Fed’s Balance Sheet,Balance sheet economic club miami,0.33,False
+barr20260326a,barr,2026-03-26,barr_2026-03-26_economic-outlook-monetary-policy-mar-2026,speech,1.0,False,75,Brief Remarks on the Economic Outlook and Monetary Policy,Economic outlook monetary policy mar 2026,0.65,False
+barr20260331a,barr,2026-03-31,barr_2026-03-31_stablecoins-brief-remarks,speech,,True,0,Brief Remarks on Stablecoins,Stablecoins brief remarks,0.49,False
+bowman20260331a,bowman,2026-03-31,bowman_2026-03-31_supporting-small-businesses,speech,,True,5,Supporting Small Businesses,Supporting small businesses,1.0,False
+jefferson20260407a,jefferson,2026-04-07,jefferson_2026-04-07_economic-outlook-labor-market,speech,0.0,False,45,Economic Outlook and the Labor Market,Economic outlook labor market,0.88,False
+barr20260414a,barr,2026-04-14,barr_2026-04-14_rural-communities,speech,,True,3,Rural Communities: Worth the Investment,Rural communities,0.61,False
+waller20260417a,waller,2026-04-17,waller_2026-04-17_one-transitory-shock-after-another,speech,0.0,False,80,One Transitory Shock After Another,One transitory shock after another,1.0,False
+waller20260421a,waller,2026-04-21,waller_2026-04-21_modernizing-federal-reserve-operations,speech,,True,0,Modernizing Federal Reserve Operations in the 21st Century,Modernizing federal reserve operations,0.79,False
+bowman20260505a,bowman,2026-05-05,bowman_2026-05-05_a-coordinated-approach-to-consumer-fraud-protection,speech,,True,0,A Coordinated Approach to Consumer Fraud Protection,A coordinated approach to consumer fraud protection,1.0,False
+waller20260508a,waller,2026-05-08,waller_2026-05-08_update-federal-reserve-bank-operations,speech,,True,0,Update On Federal Reserve Bank Operations,Update federal reserve bank operations,0.96,False
+bowman20260508a,bowman,2026-05-08,bowman_2026-05-08_when-regulation-reshapes-markets-migration-corporate-lending,speech,,True,0,When Regulation Reshapes Markets: The Migration of Corporate Lending,When regulation reshapes markets migration corporate lending,0.94,False
+cook20260508a,cook,2026-05-08,cook_2026-05-08_tokenization-financial-system-bceao,speech,,True,0,Perspectives on Tokenization and Implications for the Financial System,Tokenization financial system bceao,0.55,False
+bowman20260514a,bowman,2026-05-14,bowman_2026-05-14_opening-remarks,speech,,True,0,Opening Remarks,Opening remarks,1.0,False
+barr20260514a,barr,2026-05-14,barr_2026-05-14_efficient-effective-central-banking-balance-sheet,speech,,True,5,Efficient and Effective Central Banking: Beyond the Balance Sheet,Efficient effective central banking balance sheet,0.86,False
+barr20260520a,barr,2026-05-20,barr_2026-05-20_measuring-financial-health,speech,,True,0,Measuring Financial Health,Measuring financial health,1.0,False
+waller20260522a,waller,2026-05-22,waller_2026-05-22_policy-risks-have-changed,speech,1.0,False,85,Policy Risks Have Changed,Policy risks have changed,1.0,False
+jefferson20260527a,jefferson,2026-05-27,jefferson_2026-05-27_global-economic-developments-us-economy,speech,0.5,False,45,Global Economic Developments and the U.S. Economy,Global economic developments US economy,0.89,False
+cook20260527a,cook,2026-05-27,cook_2026-05-27_siepr-fireside-chat-ai-economy,fireside_chat,1.0,False,30,The Opportunities and Risks AI Presents for the Economy and Financial System,Siepr fireside chat ai economy,0.26,False
+bowman20260529a,bowman,2026-05-29,bowman_2026-05-29_framework-for-practical-monetary-policy-decision-making,speech,-0.5,False,75,A Framework for Practical Monetary Policy Decision Making,Framework for practical monetary policy decision making,0.98,False
+powell20260531a,powell,2026-05-31,powell_2026-05-31_jfk-profile-in-courage-acceptance,speech,,True,5,Acceptance Remarks,Jfk profile in courage acceptance,0.39,False
+barr20260606a,barr,2026-06-06,barr_2026-06-06_deregulating-financial-boom,speech,,True,0,Deregulating in a Financial Boom: What Could Go Wrong?,Deregulating financial boom,0.67,False
+waller20260622a,waller,2026-06-22,waller_2026-06-22_international-role-dollar,speech,,True,0,Welcoming Remarks on the International Role of the U.S. Dollar,International role dollar,0.57,False
+cook20260624a,cook,2026-06-24,cook_2026-06-24_small-business-symposium,speech,,True,0,Welcome Remarks,Small business symposium,0.15,False
+waller20260706a,waller,2026-07-06,waller_2026-07-06_bank-of-italy-escb-policy-transmission,speech,0.0,False,20,Two Thoughts on the Transmission of Monetary Policy,Bank of italy escb policy transmission,0.4,False
+bowman20260707a,bowman,2026-07-07,bowman_2026-07-07_fsb-ai-sound-practices,speech,,True,0,Opening Remarks on Sound Practices for Artificial Intelligence,Fsb ai sound practices,0.4,False
+bowman20260713a,bowman,2026-07-13,bowman_2026-07-13_bpi-modernizing-financial-regulation,speech,,True,0,Modernizing Financial Regulation,Bpi modernizing financial regulation,0.94,False
+waller20260713a,waller,2026-07-13,waller_2026-07-13_monetary-policy-at-crossroads,speech,1.5,False,90,Monetary Policy at a Crossroads,Monetary policy at crossroads,0.97,False
+barr20260714a,barr,2026-07-14,barr_2026-07-14_ai-living-standards-inequality,speech,,True,0,Will Artificial Intelligence Broadly Raise Living Standards or Drive Income and Wealth Inequality?,Ai living standards inequality,0.47,False
+bowman20260714a,bowman,2026-07-14,bowman_2026-07-14_responsible-innovation-financial-inclusion,speech,,True,0,Responsible Innovation and Financial Inclusion,Responsible innovation financial inclusion,0.95,False
+cook20260715a,cook,2026-07-15,cook_2026-07-15_economic-outlook-exchequer-club,speech,2.0,False,90,Economic Outlook,Economic outlook exchequer club,0.68,False
+jefferson20260716a,jefferson,2026-07-16,jefferson_2026-07-16_navigating-economic-shocks-siepr,speech,1.0,False,30,Navigating Economic Shocks: A Monetary Policymaker’s Perspective,Navigating economic shocks siepr,0.6,False
+cook20260805a,cook,2026-08-05,cook_2026-08-05_outlook-alaskan-economies,speech,1.5,False,55,Outlook for the U.S. and Alaskan Economies,Outlook alaskan economies,0.75,False
+warsh20260828a,warsh,2026-08-28,warsh_2026-08-28_in-our-time,speech,1.5,False,55,In Our Time,In our time,1.0,False
+barr20260901a,barr,2026-09-01,barr_2026-09-01_second-chance-lending-forum,speech,1.0,False,10,Unlocking Opportunities for Workers and Entrepreneurs with a Criminal Record,Second chance lending forum,0.21,False
+waller20260903a,waller,2026-09-03,waller_2026-09-03_economic-outlook-policy-communication,speech,1.0,False,75,The Economic Outlook and Some Comments on My Policy Communication,Economic outlook policy communication,0.73,False
+bowman20260918a,bowman,2026-09-18,bowman_2026-09-18_mansion-house-stress-testing,speech,,True,0,The Final Chapter on Modernizing Bank Regulatory Stress Testing,Mansion house stress testing,0.46,True
+bowman20260918b,bowman,2026-09-18,bowman_2026-09-18_mansion-house-svb-review,speech,,True,0,Initial Findings from Independent Review of Silicon Valley Bank,Mansion house svb review,0.28,False
+jefferson20260922a,jefferson,2026-09-22,jefferson_2026-09-22_discount-window-modernization,speech,,True,0,Discount Window Modernization and Treasury Market Functioning,Discount window modernization,0.64,False
+barr20260923a,barr,2026-09-23,barr_2026-09-23_costs-of-shelter,speech,1.0,False,15,A Long-Term View on the Costs of Shelter,Costs of shelter,0.57,False
+cook20260928a,cook,2026-09-28,cook_2026-09-28_ai-and-the-economy,speech,1.5,False,30,An Update on AI and the Economy,Ai and the economy,0.73,False
+barr20260929a,barr,2026-09-29,barr_2026-09-29_economic-conditions-monetary-policy,speech,2.0,False,30,Economic Conditions and Monetary Policy,Economic conditions monetary policy,0.95,False
+bowman20260929a,bowman,2026-09-29,bowman_2026-09-29_community-bank-cyber-workshop,speech,,True,0,Opening Remarks,Community bank cyber workshop,0.41,False
+cook20260930a,cook,2026-09-30,cook_2026-09-30_dual-mandate-rural-america,speech,0.5,False,10,The Dual Mandate in Rural America,Dual mandate rural america,0.88,False
+jefferson20261001a,jefferson,2026-10-01,jefferson_2026-10-01_us-economy-monetary-policy,speech,1.0,False,55,The U.S. Economy and Monetary Policy,US economy monetary policy,0.84,False
+waller20261001a,waller,2026-10-01,waller_2026-10-01_fred-ai-data,speech,,True,0,The Data Version of Godzilla versus Kong: FRED Takes on AI,Fred ai data,0.17,False
+bowman20261001a,bowman,2026-10-01,bowman_2026-10-01_modernizing-financial-regulation-eslr,speech,,True,0,Modernizing Financial Regulation: Initial Observations from eSLR,Modernizing financial regulation eslr,0.73,False
+bowman20261006a,bowman,2026-10-06,bowman_2026-10-06_modernizing-regulatory-supervisory-landscape,speech,,True,0,Modernizing the Regulatory and Supervisory Landscape,Modernizing regulatory supervisory landscape,0.92,False
+waller20261008a,waller,2026-10-08,waller_2026-10-08_signaling-value-summary-economic-projections,speech,2.5,False,95,The Signaling Value of the Summary of Economic Projections,Signaling value summary economic projections,0.86,False
+bowman20261014a,bowman,2026-10-14,bowman_2026-10-14_supervisory-modernization-svb,speech,,True,0,Supervisory Modernization After Silicon Valley Bank,Supervisory modernization svb,0.72,False
+bowman20261110a,bowman,2026-11-10,bowman_2026-11-10_cfr-us-economy-monetary-policy,speech,1.0,False,65,The U.S. Economy and Considerations for Monetary Policy,Cfr US economy monetary policy,0.64,False
+waller20261110a,waller,2026-11-10,waller_2026-11-10_boe-watchers-economic-outlook,speech,2.5,False,75,The Economic Outlook and Some Thoughts on Labor Market Dynamism,Boe watchers economic outlook,0.43,False
+barr20261112a,barr,2026-11-12,barr_2026-11-12_yale-inequality-ai,speech,,True,0,American Inequality and the Future of AI ,Yale inequality ai,0.54,False
+jefferson20261113a,jefferson,2026-11-13,jefferson_2026-11-13_productivity-puzzles-macroeconomy,speech,1.0,False,30,"New Technology, Old Questions: Productivity Puzzles  and the Macroeconomy ",Productivity puzzles macroeconomy,0.62,False
+barr20261116a,barr,2026-11-16,barr_2026-11-16_ai-financial-stability,speech,,True,0,Some Potential Financial Stability Implications of Artificial Intelligence,Ai financial stability,0.44,False
+warsh20261116a,warsh,2026-11-16,warsh_2026-11-16_productivity-jobs-task-force-opening,speech,,True,2,Opening Remarks,Productivity jobs task force opening,0.27,False
+waller20261117a,waller,2026-11-17,waller_2026-11-17_clearing-house-payments-tokenized-markets,speech,,True,0,Considerations at the Intersection of Payments and Tokenized Markets,Clearing house payments tokenized markets,0.62,False
+barr20261118a,barr,2026-11-18,barr_2026-11-18_making-missing-markets,speech,1.0,False,10,Investing in America’s Underserved Communities,Making missing markets,0.29,False
+jefferson20261119a,jefferson,2026-11-19,jefferson_2026-11-19_imf-brazil-inflation-targeting,speech,0.0,False,60,Monetary Policy amid Frequent and Complex Shocks,IMF brazil inflation targeting,0.21,False
+cook20261120a,cook,2026-11-20,cook_2026-11-20_us-economy-global-context,speech,3.0,False,60,The U.S. Economy in Global Context,US economy global context,0.85,False
+waller20261120a,waller,2026-11-20,waller_2026-11-20_college-fed-challenge-opening-remarks,speech,,True,0,Opening Remarks,College FED challenge opening remarks,0.58,False
+bowman20261125a,bowman,2026-11-25,bowman_2026-11-25_modernizing-banking-supervision-americas,speech,,True,0,Modernizing Banking Supervision: A Shared Agenda for the Americas,Modernizing banking supervision americas,0.76,False

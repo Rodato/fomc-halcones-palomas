@@ -1,0 +1,39 @@
+{
+ "id": "bowman20231018a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5.5",
+ "modelo_servido": "anthropic/claude-sonnet-5.5",
+ "proveedor": "Azure",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "0",
+  "mp_share": 30,
+  "rationale": "The speaker says inflation is still too high and stresses focus on returning it to 2 percent, but gives no directional signal on the policy path and is mostly describing a listening event and spending patterns.",
+  "quote": "Inflation has come down, but we know that it is still too high",
+  "low_confidence": true
+ },
+ "usage": {
+  "prompt_tokens": 3304,
+  "completion_tokens": 113,
+  "total_tokens": 3417,
+  "cost": 0.007738,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.007738,
+   "upstream_inference_prompt_cost": 0.006608,
+   "upstream_inference_completions_cost": 0.00113
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:39:39"
+}

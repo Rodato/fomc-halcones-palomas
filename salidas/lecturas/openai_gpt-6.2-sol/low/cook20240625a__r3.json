@@ -1,0 +1,39 @@
+{
+ "id": "cook20240625a",
+ "lectura": 3,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "0",
+  "mp_share": 82,
+  "rationale": "The speaker supports holding rates at their current restrictive level, weighs inflation and employment risks on both sides, and signals eventual easing without favoring an earlier cut.",
+  "quote": "I believe that our current policy is well positioned to respond as needed to any changes in the economic outlook.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 4231,
+  "completion_tokens": 97,
+  "total_tokens": 4328,
+  "cost": 0.0013988,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4228,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0013988,
+   "upstream_inference_prompt_cost": 0.0004288,
+   "upstream_inference_completions_cost": 0.00097
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:55:56"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "bowman20240403a",
+ "lectura": 3,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "The speaker discusses bank liquidity, supervision, and emergency lending without taking a position on the monetary-policy stance or outlook.",
+  "quote": "The discount window is a small but important element of bank liquidity",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 6766,
+  "completion_tokens": 81,
+  "total_tokens": 6847,
+  "cost": 0.0014923,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 6763,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0014923,
+   "upstream_inference_prompt_cost": 0.0006823,
+   "upstream_inference_completions_cost": 0.00081
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:57:09"
+}

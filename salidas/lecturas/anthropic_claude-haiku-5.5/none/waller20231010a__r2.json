@@ -1,0 +1,39 @@
+{
+ "id": "waller20231010a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-haiku-5.5",
+ "modelo_servido": "anthropic/claude-haiku-5.5",
+ "proveedor": "Azure",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 92,
+  "rationale": "The speaker stresses that restrictive policy is needed to bring inflation back to 2 percent and says they are determined to bring inflation down and will stay on the job, a firm hawkish lean, though framed within a broader discussion of frameworks and rules.",
+  "quote": "when the FOMC began raising the federal funds rate in March 2022 to tame inflation, it used forward guidance to make clear our intention to reach a policy stance that is sufficiently restrictive to bring inflation back to 2 percent",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 10896,
+  "completion_tokens": 190,
+  "total_tokens": 11086,
+  "cost": 0.0011846,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011846,
+   "upstream_inference_prompt_cost": 0.0010896,
+   "upstream_inference_completions_cost": 9.5e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:03"
+}

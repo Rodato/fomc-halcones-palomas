@@ -1,0 +1,39 @@
+{
+ "id": "miran20250922a",
+ "lectura": 1,
+ "modelo": "x-ai/grok-4.3",
+ "modelo_servido": "x-ai/grok-4.3",
+ "proveedor": "xAI",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-2.5",
+  "mp_share": 95,
+  "rationale": "The speaker argues that current policy is excessively restrictive by roughly 2 percentage points and should be eased materially to protect the employment mandate, citing a combination of sharply lower r* and disinflation forces.",
+  "quote": "Leaving short-term interest rates roughly 2 percentage points too tight risks unnecessary layoffs and higher unemployment.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 6985,
+  "completion_tokens": 82,
+  "total_tokens": 7067,
+  "cost": 0.00772665,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00772665,
+   "upstream_inference_prompt_cost": 0.00752165,
+   "upstream_inference_completions_cost": 0.000205
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:10"
+}

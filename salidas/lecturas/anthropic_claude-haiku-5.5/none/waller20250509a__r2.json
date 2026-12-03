@@ -1,0 +1,39 @@
+{
+ "id": "waller20250509a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-haiku-5.5",
+ "modelo_servido": "anthropic/claude-haiku-5.5",
+ "proveedor": "Google",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 10,
+  "rationale": "The speech is a retrospective on academic research into central bank commitment, credibility, and institutional design, with no statement of the speaker's current view on the direction of monetary policy; the one policy-adjacent point is about independence and structure, not the stance.",
+  "quote": "So, I can finally thank John for sending me on a wonderful journey that he had no idea he launched me on.",
+  "low_confidence": true
+ },
+ "usage": {
+  "prompt_tokens": 5787,
+  "completion_tokens": 146,
+  "total_tokens": 5933,
+  "cost": 0.0006517,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006517,
+   "upstream_inference_prompt_cost": 0.0005787,
+   "upstream_inference_completions_cost": 7.3e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:45"
+}

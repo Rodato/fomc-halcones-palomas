@@ -1,0 +1,39 @@
+{
+ "id": "bowman20261110a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-haiku-5.5",
+ "modelo_servido": "anthropic/claude-haiku-5.5",
+ "proveedor": "Anthropic",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 70,
+  "rationale": "The speaker stresses that inflation progress has disappointed and that bringing it down remains a priority, with a further hike not ruled out and cuts pushed out, but balances this with a stable labor market, a high bar for additional tightening, and a forecast of inflation moving toward 2 percent next year, so the lean is mildly hawkish.",
+  "quote": "Therefore, bringing inflation down remains a priority.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 8372,
+  "completion_tokens": 160,
+  "total_tokens": 8532,
+  "cost": 0.0009172,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009172,
+   "upstream_inference_prompt_cost": 0.0008372,
+   "upstream_inference_completions_cost": 8e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:13"
+}

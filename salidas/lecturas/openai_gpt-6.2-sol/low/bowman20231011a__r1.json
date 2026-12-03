@@ -1,0 +1,39 @@
+{
+ "id": "bowman20231011a",
+ "lectura": 1,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "2",
+  "mp_share": 10,
+  "rationale": "The speaker signals that rates may need to rise further and remain restrictive because inflation is still above target and demand and labor markets remain strong.",
+  "quote": "the policy rate may need to rise further and stay restrictive for some time",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 4887,
+  "completion_tokens": 87,
+  "total_tokens": 4974,
+  "cost": 0.0104652,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1092,
+   "cache_write_tokens": 3792,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0104652,
+   "upstream_inference_prompt_cost": 0.0095952,
+   "upstream_inference_completions_cost": 0.00087
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:55:25"
+}

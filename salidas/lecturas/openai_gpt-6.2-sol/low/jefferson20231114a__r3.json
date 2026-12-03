@@ -1,0 +1,39 @@
+{
+ "id": "jefferson20231114a",
+ "lectura": 3,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "0",
+  "mp_share": 15,
+  "rationale": "The speaker weighs gradual and forceful responses to uncertainty, noting that persistent inflation can warrant a stronger response without signaling a preference for tighter or easier policy now.",
+  "quote": "the best response to uncertainty can be context specific and can vary over time.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 6111,
+  "completion_tokens": 91,
+  "total_tokens": 6202,
+  "cost": 0.0015268,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 6108,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0015268,
+   "upstream_inference_prompt_cost": 0.0006168,
+   "upstream_inference_completions_cost": 0.00091
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:55:31"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "cook20250509a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-haiku-5.5",
+ "modelo_servido": "anthropic/claude-haiku-5.5",
+ "proveedor": "Azure",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-1",
+  "mp_share": 45,
+  "rationale": "The speaker sees productivity gains and AI as reducing inflation pressure and the need for restrictive policy, while trade-policy drag could argue for holding rates higher longer, leaving a tilt toward easing with hedging.",
+  "quote": "a rise in potential output lessens the need to use monetary policy to slow demand",
+  "low_confidence": true
+ },
+ "usage": {
+  "prompt_tokens": 4746,
+  "completion_tokens": 132,
+  "total_tokens": 4878,
+  "cost": 0.0005406,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005406,
+   "upstream_inference_prompt_cost": 0.0004746,
+   "upstream_inference_completions_cost": 6.6e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:28"
+}

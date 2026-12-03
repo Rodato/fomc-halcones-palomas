@@ -1,0 +1,39 @@
+{
+ "id": "barr20230718a",
+ "lectura": 2,
+ "modelo": "x-ai/grok-4.3",
+ "modelo_servido": "x-ai/grok-4.3",
+ "proveedor": "xAI",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "The document contains no discussion of monetary-policy stance, outlook, or the appropriate path for rates, balance-sheet policy, or related tools.",
+  "quote": "Thank you for the invitation to join you in commemorating 55 years since the Fair Housing Act became law.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 4109,
+  "completion_tokens": 70,
+  "total_tokens": 4179,
+  "cost": 0.00101045,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00101045,
+   "upstream_inference_prompt_cost": 0.00083545,
+   "upstream_inference_completions_cost": 0.000175
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:37"
+}

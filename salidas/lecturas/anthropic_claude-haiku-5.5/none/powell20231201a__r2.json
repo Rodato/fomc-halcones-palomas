@@ -1,0 +1,39 @@
+{
+ "id": "powell20231201a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-haiku-5.5",
+ "modelo_servido": "anthropic/claude-haiku-5.5",
+ "proveedor": "Azure",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 45,
+  "rationale": "The speaker stresses core inflation still well above target and that policy remains restrictive with further tightening possible, but also notes labor market cooling, uncertainty, and the risks of under- and over-tightening becoming more balanced, yielding a cautious hawkish lean.",
+  "quote": "It would be premature to conclude with confidence that we have achieved a sufficiently restrictive stance, or to speculate on when policy might ease. We are prepared to tighten policy further if it becomes appropriate to do so.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 5072,
+  "completion_tokens": 190,
+  "total_tokens": 5262,
+  "cost": 0.0006022,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006022,
+   "upstream_inference_prompt_cost": 0.0005072,
+   "upstream_inference_completions_cost": 9.5e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:31"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "powell20250307a",
+ "lectura": 3,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "0",
+  "mp_share": 75,
+  "rationale": "The speaker favors waiting for clarity and lays out two-sided conditions for maintaining restraint longer or easing, without signaling a preference for either path.",
+  "quote": "Our current policy stance is well positioned to deal with the risks and uncertainties that we face in pursuing both sides of our dual mandate.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 2211,
+  "completion_tokens": 98,
+  "total_tokens": 2309,
+  "cost": 0.0012068,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2208,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0012068,
+   "upstream_inference_prompt_cost": 0.0002268,
+   "upstream_inference_completions_cost": 0.00098
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:19"
+}

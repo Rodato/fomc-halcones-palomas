@@ -1,0 +1,39 @@
+{
+ "id": "barr20231128a",
+ "lectura": 3,
+ "modelo": "x-ai/grok-4.3",
+ "modelo_servido": "x-ai/grok-4.3",
+ "proveedor": "xAI",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "The document is entirely about the modernized Community Reinvestment Act and its benefits for Indian Country; it contains no discussion of the stance or outlook of monetary policy.",
+  "quote": "I'm grateful for the opportunity to join you today as we discuss the updated Community Reinvestment Act regulations and what they mean for Indian Country.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 2787,
+  "completion_tokens": 95,
+  "total_tokens": 2882,
+  "cost": 0.00089885,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2688,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00089885,
+   "upstream_inference_prompt_cost": 0.00066135,
+   "upstream_inference_completions_cost": 0.0002375
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:42"
+}

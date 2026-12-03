@@ -1,0 +1,39 @@
+{
+ "id": "bowman20230420a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5.5",
+ "modelo_servido": "anthropic/claude-sonnet-5.5",
+ "proveedor": "Anthropic",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "0",
+  "mp_share": 15,
+  "rationale": "Brief opening remarks for a listening session with only passing mention that the Fed is focused on lowering inflation with higher rates, and no stated view on the policy path.",
+  "quote": "the Fed has been focused on lowering inflation, which is essential if we want to support a growing economy and rising incomes",
+  "low_confidence": true
+ },
+ "usage": {
+  "prompt_tokens": 2849,
+  "completion_tokens": 123,
+  "total_tokens": 2972,
+  "cost": 0.006928,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.006928,
+   "upstream_inference_prompt_cost": 0.005698,
+   "upstream_inference_completions_cost": 0.00123
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:20"
+}

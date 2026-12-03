@@ -1,0 +1,39 @@
+{
+ "id": "barr20231128a",
+ "lectura": 2,
+ "modelo": "openai/gpt-6.2-sol",
+ "modelo_servido": "openai/gpt-6.2-sol",
+ "proveedor": "OpenAI",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "The speech discusses Community Reinvestment Act regulations and access to credit in Indian Country without addressing the stance or outlook of monetary policy.",
+  "quote": "we discuss the updated Community Reinvestment Act regulations and what they mean for Indian Country",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 2644,
+  "completion_tokens": 87,
+  "total_tokens": 2731,
+  "cost": 0.0011401,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2641,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011401,
+   "upstream_inference_prompt_cost": 0.0002701,
+   "upstream_inference_completions_cost": 0.00087
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:57:01"
+}

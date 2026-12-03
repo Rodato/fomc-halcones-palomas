@@ -1,0 +1,39 @@
+{
+ "id": "powell20251201a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5.5",
+ "modelo_servido": "anthropic/claude-sonnet-5.5",
+ "proveedor": "Anthropic",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "Ceremonial remarks honoring George Shultz; the speaker explicitly says he will not address current economic conditions or monetary policy.",
+  "quote": "Just to be clear, I will not address current economic conditions or monetary policy.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 3364,
+  "completion_tokens": 105,
+  "total_tokens": 3469,
+  "cost": 0.007778,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.007778,
+   "upstream_inference_prompt_cost": 0.006728,
+   "upstream_inference_completions_cost": 0.00105
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:36"
+}

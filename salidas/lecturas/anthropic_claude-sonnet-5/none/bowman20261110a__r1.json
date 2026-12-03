@@ -1,0 +1,39 @@
+{
+ "id": "bowman20261110a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "anthropic/claude-sonnet-5",
+ "proveedor": "Claude Platform on AWS",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 65,
+  "rationale": "Bowman supports holding rates steady, emphasizes persistent and broadening inflation as the priority while weighing costs of further tightening against financial conditions, yielding a mild hawkish tilt rather than advocacy for cuts or hikes.",
+  "quote": "with the labor market improving since last year, I am more attentive to the inflation side of our mandate.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 8371,
+  "completion_tokens": 143,
+  "total_tokens": 8514,
+  "cost": 0.018172,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018172,
+   "upstream_inference_prompt_cost": 0.016742,
+   "upstream_inference_completions_cost": 0.00143
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:39:58"
+}

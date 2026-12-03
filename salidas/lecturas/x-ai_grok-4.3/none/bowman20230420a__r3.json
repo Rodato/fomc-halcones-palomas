@@ -1,0 +1,39 @@
+{
+ "id": "bowman20230420a",
+ "lectura": 3,
+ "modelo": "x-ai/grok-4.3",
+ "modelo_servido": "x-ai/grok-4.3",
+ "proveedor": "xAI",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 15,
+  "rationale": "The speaker notes the Fed’s focus on lowering inflation and the use of higher interest rates but does not advocate any specific policy stance or signal a preference for tighter or easier policy.",
+  "quote": "Lately, as you know, the Fed has been focused on lowering inflation, which is essential if we want to support a growing economy and rising incomes.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 1907,
+  "completion_tokens": 102,
+  "total_tokens": 2009,
+  "cost": 0.00075715,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1792,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00075715,
+   "upstream_inference_prompt_cost": 0.00050215,
+   "upstream_inference_completions_cost": 0.000255
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:56:29"
+}

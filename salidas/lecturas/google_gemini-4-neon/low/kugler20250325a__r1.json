@@ -1,0 +1,39 @@
+{
+ "id": "kugler20250325a",
+ "lectura": 1,
+ "modelo": "google/gemini-4-neon",
+ "modelo_servido": "google/gemini-4-neon",
+ "proveedor": "Google",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "1",
+  "mp_share": 30,
+  "rationale": "The speaker expresses a mild hawkish lean by highlighting stalled disinflation, rising inflation expectations, and a solid labor market to support holding the restrictive policy rate steady for some time.",
+  "quote": "The committee can react to new developments by holding at the current rate for some time as we closely monitor incoming data and the cumulative effects of new policies.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 3932,
+  "completion_tokens": 855,
+  "total_tokens": 4787,
+  "cost": 0.024621,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024621,
+   "upstream_inference_prompt_cost": 0.011796,
+   "upstream_inference_completions_cost": 0.012825
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 746,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:59:00"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "bowman20230420a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-haiku-5.5",
+ "modelo_servido": "anthropic/claude-haiku-5.5",
+ "proveedor": "Azure",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 10,
+  "rationale": "The remarks are largely ceremonial and focused on workforce development and education; the only policy reference is a brief description of the Fed's listening effort and inflation context without any advocacy for tighter or easier policy.",
+  "quote": "Lately, as you know, the Fed has been focused on lowering inflation, which is essential if we want to support a growing economy and rising incomes.",
+  "low_confidence": true
+ },
+ "usage": {
+  "prompt_tokens": 2848,
+  "completion_tokens": 146,
+  "total_tokens": 2994,
+  "cost": 0.0003578,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003578,
+   "upstream_inference_prompt_cost": 0.0002848,
+   "upstream_inference_completions_cost": 7.3e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:35"
+}

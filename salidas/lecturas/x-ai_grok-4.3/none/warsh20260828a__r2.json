@@ -1,0 +1,39 @@
+{
+ "id": "warsh20260828a",
+ "lectura": 2,
+ "modelo": "x-ai/grok-4.3",
+ "modelo_servido": "x-ai/grok-4.3",
+ "proveedor": "xAI",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 65,
+  "rationale": "The speaker’s emphasis on the Fed’s firm 2 % target, the need to be confident that underlying inflation is declining at sufficient speed, and the insistence that the central bank bears responsibility for sustained high inflation signal a clear tilt toward restraint, tempered by the acknowledgment that policy should remain data-dependent.",
+  "quote": "We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 6950,
+  "completion_tokens": 107,
+  "total_tokens": 7057,
+  "cost": 0.0088206,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0088206,
+   "upstream_inference_prompt_cost": 0.0085531,
+   "upstream_inference_completions_cost": 0.0002675
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:55:50"
+}

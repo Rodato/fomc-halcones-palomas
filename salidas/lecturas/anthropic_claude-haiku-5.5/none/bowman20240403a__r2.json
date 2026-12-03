@@ -1,0 +1,39 @@
+{
+ "id": "bowman20240403a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-haiku-5.5",
+ "modelo_servido": "anthropic/claude-haiku-5.5",
+ "proveedor": "Azure",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 5,
+  "rationale": "The speech addresses lender-of-last-resort liquidity, discount window design, and bank regulation rather than the stance or outlook of monetary policy (interest rate path), so no hawk-dove stance can be scored.",
+  "quote": "The discount window has not historically functioned as a source of ordinary day-to-day liquidity for the banking system, but rather as a backup liquidity resource and it is priced as such.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 10853,
+  "completion_tokens": 160,
+  "total_tokens": 11013,
+  "cost": 0.0011653,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011653,
+   "upstream_inference_prompt_cost": 0.0010853,
+   "upstream_inference_completions_cost": 8e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:40:52"
+}
