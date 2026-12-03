@@ -1,0 +1,39 @@
+{
+ "id": "barr20231128a",
+ "lectura": 3,
+ "modelo": "google/gemini-4-neon",
+ "modelo_servido": "google/gemini-4-neon",
+ "proveedor": "Google",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "The speech focuses entirely on the modernized Community Reinvestment Act regulations and community development in Indian Country, with no discussion of the monetary-policy stance or outlook.",
+  "quote": "I'm grateful for the opportunity to join you today as we discuss the updated Community Reinvestment Act regulations and what they mean for Indian Country.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 2939,
+  "completion_tokens": 394,
+  "total_tokens": 3333,
+  "cost": 0.0121905,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 890,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0121905,
+   "upstream_inference_prompt_cost": 0.0062805,
+   "upstream_inference_completions_cost": 0.00591
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 291,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T16:01:58"
+}

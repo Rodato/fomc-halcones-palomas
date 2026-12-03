@@ -1,0 +1,39 @@
+{
+ "id": "bowman20231205a",
+ "lectura": 3,
+ "modelo": "google/gemini-4-neon",
+ "modelo_servido": "google/gemini-4-neon",
+ "proveedor": "Google",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "The speech focuses exclusively on financial inclusion, community banking, small-dollar lending, and Federal Reserve outreach programs, with no discussion of the stance or outlook of monetary policy.",
+  "quote": "Today, I will discuss my views on why financial inclusion is important to all of us—from community banks to central banks.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 4387,
+  "completion_tokens": 295,
+  "total_tokens": 4682,
+  "cost": 0.017586,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017586,
+   "upstream_inference_prompt_cost": 0.013161,
+   "upstream_inference_completions_cost": 0.004425
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 181,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T16:02:04"
+}

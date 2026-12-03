@@ -1,0 +1,39 @@
+{
+ "id": "powell20231108a",
+ "lectura": 2,
+ "modelo": "google/gemini-4-neon",
+ "modelo_servido": "google/gemini-4-neon",
+ "proveedor": "Google",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "These ceremonial remarks celebrate the centennial of the Division of Research and Statistics and contain no discussion of the monetary-policy stance or outlook.",
+  "quote": "It is great to be here to honor the Division of Research and Statistics (R&S) and humbling to see so many Fed people who served the institution over long and distinguished careers and have returned for this great occasion.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 2435,
+  "completion_tokens": 441,
+  "total_tokens": 2876,
+  "cost": 0.01392,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01392,
+   "upstream_inference_prompt_cost": 0.007305,
+   "upstream_inference_completions_cost": 0.006615
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 314,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T16:02:23"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "barr20230718a",
+ "lectura": 2,
+ "modelo": "google/gemini-4-neon",
+ "modelo_servido": "google/gemini-4-neon",
+ "proveedor": "Google",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "The speech focuses entirely on fair lending supervision, the Community Reinvestment Act, and housing discrimination, with no discussion of the monetary-policy stance or outlook.",
+  "quote": "I'll start with a few words on the Federal Reserve's role in eradicating discrimination in lending.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 4439,
+  "completion_tokens": 469,
+  "total_tokens": 4908,
+  "cost": 0.020352,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020352,
+   "upstream_inference_prompt_cost": 0.013317,
+   "upstream_inference_completions_cost": 0.007035
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 372,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T16:01:40"
+}

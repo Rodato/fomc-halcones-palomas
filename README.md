@@ -32,12 +32,20 @@ federalreserve.gov.
 
 | Modelo | r con Furman | Error medio | A ±0,5 de Furman | Acuerdo en NA | US$ por lectura |
 |---|---|---|---|---|---|
-| Claude Sonnet 5 (el de Furman) | 0,97 | 0,16 | 100 % | 100 % | 0,016 |
-| Claude Sonnet 5.5 | 0,94 | 0,29 | 88 % | 100 % | 0,016 |
-| Claude Haiku 5.5 | 0,56 | 0,70 | 68 % | 94 % | 0,0008 |
+| Claude Sonnet 5 (el de Furman) | 0,97 | 0,16 | 100 % | 50/50 | 0,016 |
+| Gemini 4 Neon | 0,96 | 0,26 | 95 % | 48/50 | 0,027 |
+| Claude Sonnet 5.5 | 0,94 | 0,29 | 88 % | 50/50 | 0,016 |
+| GPT-6.2 Sol | 0,94 | 0,31 | 88 % | 50/50 | 0,004 |
+| Grok 4.3 | 0,91 | 0,45 | 79 % | 49/50 | 0,003 |
+| Claude Haiku 5.5 | 0,56 | 0,70 | 68 % | 47/50 | 0,0008 |
+| Consenso Sonnet 5 + GPT + Gemini (mediana) | 0,96 | 0,23 | 95 % | 50/50 | 0,047 |
 
-GPT-6.2 Sol, Gemini 4 Neon y Grok 4.3 están en curso; `scripts/tabla_modelos.py` arma la tabla completa y el consenso entre
-proveedores.
+- Los puntajes de Furman salen de Claude Sonnet 5, así que el acuerdo con él favorece a ese modelo: mide la réplica, no la
+  validez. Que GPT, Gemini y Grok queden entre 0,91 y 0,96 es lo que dice que el resultado no depende de Claude.
+- Sonnet 5.5, GPT-6.2 Sol y Gemini 4 Neon no dejan apagar el razonamiento: corren con `--razonamiento low`. Gemini razona unos
+  1.000 tokens por lectura, por eso cuesta más.
+- Con los modelos buenos, las tres lecturas de un mismo discurso casi nunca difieren en 1,5 puntos o más (0 de 40).
+- Detalle por discurso y modelo: `salidas/piloto_modelos.csv` (lo arma `scripts/tabla_modelos.py`).
 
 ## Cómo correrlo
 

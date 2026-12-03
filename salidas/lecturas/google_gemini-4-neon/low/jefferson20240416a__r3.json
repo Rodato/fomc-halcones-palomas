@@ -1,0 +1,39 @@
+{
+ "id": "jefferson20240416a",
+ "lectura": 3,
+ "modelo": "google/gemini-4-neon",
+ "modelo_servido": "google/gemini-4-neon",
+ "proveedor": "Google",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "1",
+  "mp_share": 15,
+  "rationale": "The speaker adopts a mildly hawkish stance by highlighting higher-than-expected inflation and job gains and signaling a willingness to maintain the current restrictive policy stance for longer if inflation proves persistent, with no mention of easing.",
+  "quote": "if incoming data suggest that inflation is more persistent than I currently expect it to be, it will be appropriate to hold in place the current restrictive stance of policy for longer.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 7617,
+  "completion_tokens": 1020,
+  "total_tokens": 8637,
+  "cost": 0.038151,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.038151,
+   "upstream_inference_prompt_cost": 0.022851,
+   "upstream_inference_completions_cost": 0.0153
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 887,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T16:00:01"
+}

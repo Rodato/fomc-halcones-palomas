@@ -1,0 +1,39 @@
+{
+ "id": "kugler20250325a",
+ "lectura": 2,
+ "modelo": "google/gemini-4-neon",
+ "modelo_servido": "google/gemini-4-neon",
+ "proveedor": "Google AI Studio",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "1",
+  "mp_share": 30,
+  "rationale": "The speaker expresses a mild hawkish lean by emphasizing upside inflation risks, stalled disinflation, and rising inflation expectations while advocating for holding rates at a restrictive level for some time.",
+  "quote": "The committee can react to new developments by holding at the current rate for some time as we closely monitor incoming data and the cumulative effects of new policies.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 3918,
+  "completion_tokens": 800,
+  "total_tokens": 4718,
+  "cost": 0.023754,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023754,
+   "upstream_inference_prompt_cost": 0.011754,
+   "upstream_inference_completions_cost": 0.012
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 691,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T15:59:18"
+}

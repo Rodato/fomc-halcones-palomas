@@ -1,0 +1,39 @@
+{
+ "id": "powell20251201a",
+ "lectura": 3,
+ "modelo": "google/gemini-4-neon",
+ "modelo_servido": "google/gemini-4-neon",
+ "proveedor": "Google",
+ "razonamiento": "low",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "The speaker explicitly states they will not discuss current economic conditions or monetary policy, and the entire speech is a ceremonial tribute to George Shultz.",
+  "quote": "Just to be clear, I will not address current economic conditions or monetary policy.",
+  "low_confidence": false
+ },
+ "usage": {
+  "prompt_tokens": 2376,
+  "completion_tokens": 356,
+  "total_tokens": 2732,
+  "cost": 0.012468,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012468,
+   "upstream_inference_prompt_cost": 0.007128,
+   "upstream_inference_completions_cost": 0.00534
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 269,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "fecha_lectura": "2026-12-03T16:02:05"
+}
