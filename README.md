@@ -1,4 +1,4 @@
-# Halcones y palomas en el FOMC, 2012–2026
+# Halcones y palomas en el FOMC, 2006–2026
 
 Réplica y extensión de **«Who Moved on the FOMC»** de Jason Furman
 ([jasonfurman.org](https://jasonfurman.org/projects/fomc-hawk-dove-shift/), julio de 2026), que mide con un modelo de
@@ -7,15 +7,17 @@ lenguaje qué tan halcón o paloma suena cada miembro del FOMC. Proyecto de Bori
 Furman se apoya en el [Fedspeak Tracker](https://econvitals.org/tools/fedspeak/) de Econvitals: Claude Sonnet 5 lee cada
 intervención tres veces, a ciegas y por separado, y la ubica en una escala de **−3 (paloma) a +3 (halcón)**, o **NA** si no
 habla de política monetaria. Su base arranca en septiembre de 2022. Aquí se aplica el mismo prompt, literal, a todos los
-discursos del Board desde 2012, para comparar el primer gobierno de Trump, el de Biden y el segundo de Trump.
+discursos del Board desde 2006, para comparar Bernanke y la crisis de 2008, el primer gobierno de Trump, el de Biden y el segundo de Trump.
 
 ## Corpus
 
-`datos/corpus/corpus_board.jsonl`: **978 discursos de 19 miembros del Board**, del 6-ene-2012 al 25-nov-2026, todos de
+`datos/corpus/corpus_board.jsonl`: **1.357 discursos de 25 miembros del Board**, del 18-ene-2006 al 25-nov-2026, todos de
 federalreserve.gov.
 
 - 831 vienen de la base del artículo de metáforas económicas (discursos de feb-2012 a jun-2025, scrapeados en 2025).
 - 147 se bajaron el 2026-12-03 con `scripts/scrapear_fed.py` (casi todos de jun-2025 a nov-2026), con la misma extracción.
+- 379 de 2006–2011 se bajaron el 2026-12-07 con el mismo script (el índice de la Fed arranca en 2006). Se excluye un
+  discurso de 2008 de Brian Madigan, que era funcionario de la Fed y no miembro del Board.
 - Faltan cuatro textos de Bowman que la página publica en otro formato.
 - No están los presidentes de los bancos regionales ni las entrevistas, que Furman sí incluye.
 

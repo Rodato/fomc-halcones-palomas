@@ -8,7 +8,7 @@ Misma extracción que el notebook «4. Discourses_Scrapping» del paper de metá
 - Salida: datos/corpus/fed_scrapeados.jsonl, una línea por discurso. Es idempotente:
   lo que ya está en la salida no se vuelve a bajar.
 
-Correr:  .venv/bin/python scripts/scrapear_fed.py [--refrescar-indice] [--desde 2012-01-01] [--limite N]
+Correr:  .venv/bin/python scripts/scrapear_fed.py [--refrescar-indice] [--desde 2006-01-01] [--limite N]
 """
 import argparse
 import gzip
@@ -62,7 +62,7 @@ def extraer_texto(html_txt: str):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--refrescar-indice", action="store_true")
-    ap.add_argument("--desde", default="2012-01-01")
+    ap.add_argument("--desde", default="2006-01-01")  # el índice de la Fed arranca en 2006
     ap.add_argument("--limite", type=int, default=None)
     ap.add_argument("--pausa", type=float, default=2.5, help="segundos entre pedidos (como el notebook)")
     args = ap.parse_args()

@@ -72,6 +72,8 @@ def main():
             return
         vistos.add(link)
         cargo, nombre = separar_orador(orador_idx)
+        if cargo and cargo not in CARGOS:  # personal de la Fed (p. ej. Madigan, 2008), no miembros del Board
+            return
         filas.append({
             "id": Path(link).stem, "sp": apellido(nombre), "nombre": nombre, "cargo": cargo,
             "fecha": fecha, "titulo": titulo, "lugar": lugar, "link": "https://www.federalreserve.gov" + link,
