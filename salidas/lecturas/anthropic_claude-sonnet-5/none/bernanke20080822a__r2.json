@@ -1,0 +1,33 @@
+{
+ "id": "bernanke20080822a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-1",
+  "mp_share": 15,
+  "rationale": "The brief monetary-policy section defends maintaining a low funds rate target despite elevated inflation, emphasizing downside growth risks and expectations that commodity-driven inflation will moderate, indicating a dovish lean tempered by a stated commitment to price stability.",
+  "quote": "In view of the weakening outlook and the downside risks to growth, the Federal Open Market Committee (FOMC) has maintained a relatively low target for the federal funds rate despite an increase in inflationary pressures.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7689,
+  "output_tokens": 191,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.008832
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

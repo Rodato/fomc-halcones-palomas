@@ -1,0 +1,33 @@
+{
+ "id": "bernanke20100103a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 20,
+  "rationale": "This is primarily a retrospective academic/historical analysis defending past monetary policy and examining housing-bubble causes, with only a brief forward-looking note that policy should 'remain open' to using monetary policy cautiously as a supplementary tool if regulation proves insufficient, which is balanced and conditional rather than a clear directional stance.",
+  "quote": "we must remain open to using monetary policy as a supplementary tool for addressing those risks--proceeding cautiously and always keeping in mind the inherent difficulties of that approach",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 15452,
+  "output_tokens": 204,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.01666
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

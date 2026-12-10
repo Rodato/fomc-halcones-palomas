@@ -1,0 +1,33 @@
+{
+ "id": "brainard20180912a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 80,
+  "rationale": "The speaker endorses continued gradual rate hikes, notes the shorter-run neutral rate is likely to rise above its longer-run value, and flags financial stability and overheating risks, while explicitly favoring a cautious, gradual approach rather than aggressive tightening.",
+  "quote": "Over the next year or two, barring unexpected developments, continued gradual increases in the federal funds rate are likely to be appropriate to sustain full employment and inflation near its objective.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8779,
+  "output_tokens": 180,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009867
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

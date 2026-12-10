@@ -1,0 +1,33 @@
+{
+ "id": "duke20110414a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This speech focuses entirely on small business credit conditions, survey data, and lending trends, with no discussion of the Federal Reserve's monetary policy stance or interest rate outlook.",
+  "quote": "Today I will pull together information from a variety of sources, including surveys of small businesses and surveys of lenders, to paint a picture of the credit conditions currently facing small businesses.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7397,
+  "output_tokens": 151,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.00834
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "duke20120106a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-1",
+  "mp_share": 20,
+  "rationale": "The speaker describes current policy as appropriate given subdued inflation and persistent labor market slack and housing drag, signaling continued accommodation and readiness to act further to support recovery rather than any tightening.",
+  "quote": "In this environment, I believe that the current stance of monetary policy is appropriate.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8570,
+  "output_tokens": 126,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009388
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "yellen20150924a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 55,
+  "rationale": "Yellen argues current low inflation reflects transitory factors and expects it to return to 2%, and endorses a gradual but timely start to rate hikes later in 2015 to avoid the risks of waiting too long, reflecting a mild hawkish lean tempered by considerable hedging.",
+  "quote": "the more prudent strategy is to begin tightening in a timely fashion and at a gradual pace, adjusting policy as needed in light of incoming data.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 22068,
+  "output_tokens": 175,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.023131
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

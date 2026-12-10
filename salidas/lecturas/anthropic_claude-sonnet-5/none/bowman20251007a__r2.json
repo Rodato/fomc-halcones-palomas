@@ -1,0 +1,33 @@
+{
+ "id": "bowman20251007a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This speech is entirely about community bank supervision, regulation, and conference history, with no discussion of monetary policy stance or outlook.",
+  "quote": "Ensuring the future and viability of the community banking industry continues to be a top priority",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 1883
+  },
+  "cache_creation_input_tokens": 1883,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 2223,
+  "output_tokens": 103,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.005092
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

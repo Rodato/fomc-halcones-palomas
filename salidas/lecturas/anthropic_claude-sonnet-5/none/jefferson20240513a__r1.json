@@ -1,0 +1,33 @@
+{
+ "id": "jefferson20240513a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This speech is entirely about the history and mechanics of Federal Reserve communication practices, with no discussion of the current policy stance, rate path, or outlook.",
+  "quote": "Today, it's widely accepted that clear communication contributes greatly to the effective transmission of monetary policy, especially because clear communication can affect the expected path of interest rates and financial conditions more generally.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 5466,
+  "output_tokens": 150,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.006404
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

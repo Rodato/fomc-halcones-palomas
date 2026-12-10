@@ -1,0 +1,33 @@
+{
+ "id": "brainard20180403a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 10,
+  "rationale": "The speech is overwhelmingly about financial stability policy tools (capital buffers, stress tests, CCyB), with only brief, cautious remarks on monetary policy noting the economy is near full employment with fiscal stimulus boosting growth and flagging risks of accelerating inflation or financial imbalances, without a clear call for tighter policy.",
+  "quote": "If unemployment continues to decline at the rate of the past year, it could reach levels not seen in several decades. Historically, such episodes tended to see a risk of accelerating inflation in earlier decades or a risk of financial imbalances in more recent decades.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7957,
+  "output_tokens": 229,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.00929
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

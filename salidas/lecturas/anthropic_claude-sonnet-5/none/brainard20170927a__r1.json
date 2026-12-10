@@ -1,0 +1,33 @@
+{
+ "id": "brainard20170927a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 5,
+  "rationale": "This speech focuses on diversity in banking and labor market disparities by race/ethnicity, with no advocacy or signal about the current monetary policy stance or path.",
+  "quote": "While the policy tools available to the Federal Reserve are not well suited to addressing the barriers that contribute to persistent disparities in labor market outcomes, understanding these barriers and efforts to address them is vital in assessing maximum employment as well as potential growth.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7048,
+  "output_tokens": 174,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.008106
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

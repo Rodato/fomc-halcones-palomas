@@ -1,0 +1,33 @@
+{
+ "id": "kohn20091009a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 25,
+  "rationale": "This is primarily an academic/research survey about monetary economics literature and the financial crisis response, with only incidental discussion of current stance—where it does touch on policy, it defends past accommodative actions (large rate cuts, LSAPs) but explicitly rejects promising to tolerate higher inflation, reflecting a balanced, backward-looking assessment rather than advocacy for a current directional stance.",
+  "quote": "To be sure, we have not followed the theoretical prescription of promising to keep rates low enough for long enough to create a period of above-normal inflation.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8581,
+  "output_tokens": 209,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009814
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

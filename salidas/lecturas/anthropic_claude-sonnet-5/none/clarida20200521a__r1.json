@@ -1,0 +1,33 @@
+{
+ "id": "clarida20200521a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-2.5",
+  "mp_share": 70,
+  "rationale": "The speaker emphasizes a disinflationary shock, severe employment harm, and commits the Fed to continue acting \"forcefully, proactively, and aggressively\" with rates near zero and expanded asset purchases/lending facilities, explicitly noting additional support may be needed.",
+  "quote": "The Federal Reserve will continue to act forcefully, proactively, and aggressively as we deploy our toolkit—including our balance sheet, forward guidance, and lending facilities—to provide critical support to the economy",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 3617,
+  "output_tokens": 208,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.004845
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

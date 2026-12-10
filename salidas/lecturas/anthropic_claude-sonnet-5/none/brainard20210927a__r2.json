@@ -1,0 +1,33 @@
+{
+ "id": "brainard20210927a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-1.5",
+  "mp_share": 55,
+  "rationale": "Brainard emphasizes labor market slack and substantial further progress still needed before liftoff, frames inflation as transitory and driven by supply bottlenecks, and sets a much higher bar for raising rates than for tapering, signaling a dovish lean on the policy stance.",
+  "quote": "The forward guidance on maximum employment and average inflation sets a much higher bar for the liftoff of the policy rate than for slowing the pace of asset purchases.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7393,
+  "output_tokens": 178,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.008471
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

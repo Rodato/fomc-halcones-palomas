@@ -1,0 +1,33 @@
+{
+ "id": "warsh20100326a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 15,
+  "rationale": "The speech is primarily about central bank independence and credibility, but the monetary-policy-relevant portions argue strongly against inflating away debt or raising inflation targets, implying a cautious, inflation-vigilant stance consistent with a mild hawkish lean.",
+  "quote": "Central banks that desire just a little more inflation may well end up with a lot more.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 5158,
+  "output_tokens": 147,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.006081
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

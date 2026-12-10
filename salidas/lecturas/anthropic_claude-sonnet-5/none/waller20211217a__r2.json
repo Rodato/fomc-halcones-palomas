@@ -1,0 +1,33 @@
+{
+ "id": "waller20211217a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "2",
+  "mp_share": 30,
+  "rationale": "The speaker explicitly supports accelerating taper and signals a rate hike 'shortly after' purchases end, citing alarmingly high and persistent inflation and labor market near maximum employment, a clear hawkish lean tempered by some uncertainty around Omicron.",
+  "quote": "I believe an increase in the target range for the federal funds rate will be warranted shortly after our asset purchases end.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7103,
+  "output_tokens": 157,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.008076
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

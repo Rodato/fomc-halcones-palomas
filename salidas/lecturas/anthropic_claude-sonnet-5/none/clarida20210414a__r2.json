@@ -1,0 +1,33 @@
+{
+ "id": "clarida20210414a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-1",
+  "mp_share": 80,
+  "rationale": "Clarida explains and defends the new framework's commitment to keep rates near zero and continue asset purchases until inflation reaches 2% and moderately exceeds it and labor markets reach maximum employment, emphasizing patience and accommodation rather than any tightening bias.",
+  "quote": "The Committee expects to maintain an accommodative stance of monetary policy until these outcomes are achieved",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 9870,
+  "output_tokens": 156,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.010838
+ },
+ "fecha_lectura": "2026-12-09T20:51:27"
+}

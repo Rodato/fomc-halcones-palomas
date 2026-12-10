@@ -1,0 +1,33 @@
+{
+ "id": "tarullo20100326a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This speech is entirely about bank supervisory stress testing (SCAP), transparency of supervisory results, and regulatory reform, with no discussion of the monetary policy stance or outlook.",
+  "quote": "This evening I will examine an instance of this latter phenomenon, as defined by the Federal Reserve's experience with comprehensive stress testing of major financial institutions during the crisis.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 5990,
+  "output_tokens": 159,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.006973
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "powell20190311a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This speech focuses entirely on community reinvestment, CRA regulation, and economic conditions for low- and moderate-income communities without addressing the monetary-policy stance or outlook.",
+  "quote": "The Federal Reserve has an extensive community development function, related to our responsibilities under the Community Reinvestment Act (CRA), that promotes partnerships between banks and community organizations to address local community and economic development needs.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 1141,
+  "output_tokens": 168,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.002169
+ },
+ "fecha_lectura": "2026-12-09T20:51:27"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "waller20260622a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "These are welcoming remarks for a research conference on stablecoins and the dollar's international role, containing no discussion of the current monetary policy stance or outlook.",
+  "quote": "This year, we are here to discuss the implications of financial innovations, especially digital assets such as stablecoins, for the international roles of the U.S. dollar.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 1414,
+  "output_tokens": 135,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.002277
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "clarida20210113a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-1.5",
+  "mp_share": 65,
+  "rationale": "Clarida explains and defends a new framework that commits to keeping policy accommodative at the ELB until inflation reaches and moderately exceeds 2 percent and maximum employment is achieved, explicitly abandoning preemptive tightening based on low unemployment, signaling a dovish lean toward delayed liftoff and sustained accommodation.",
+  "quote": "policy will not tighten solely because the unemployment rate has fallen below any particular econometric estimate of its long-run natural level",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7161,
+  "output_tokens": 189,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.008294
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

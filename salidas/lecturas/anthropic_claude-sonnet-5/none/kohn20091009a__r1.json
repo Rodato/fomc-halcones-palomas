@@ -1,0 +1,33 @@
+{
+ "id": "kohn20091009a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-0.5",
+  "mp_share": 25,
+  "rationale": "The speech is primarily an academic survey of monetary research, but where it touches current policy it leans mildly dovish/accommodative, defending aggressive rate cuts, LSAPs, and communication to keep rates low, while declining to commit to a high-inflation strategy mainly to protect anchored expectations rather than signaling a tightening bias.",
+  "quote": "This insight influenced the historically large cuts in the federal funds rate during 2008.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8581,
+  "output_tokens": 174,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009639
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

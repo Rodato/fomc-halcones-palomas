@@ -1,0 +1,33 @@
+{
+ "id": "fischer20141011a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 25,
+  "rationale": "The speech is primarily an academic lecture on international spillovers of Fed policy, but on policy path it notes tightening will begin 'only when the U.S. expansion has advanced far enough' and risks could lead to slower removal of accommodation if foreign growth disappoints, a mildly cautious lean toward gradual normalization rather than urgency.",
+  "quote": "the tightening of U.S. policy will begin only when the U.S. expansion has advanced far enough, in terms both of reducing the output gap and of moving the inflation rate closer to our 2 percent goal",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 14249,
+  "output_tokens": 213,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.015502
+ },
+ "fecha_lectura": "2026-12-09T20:51:27"
+}

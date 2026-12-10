@@ -1,0 +1,33 @@
+{
+ "id": "kohn20060616a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 10,
+  "rationale": "This is a research-oriented speech on globalization's effects on inflation dynamics with only a brief closing statement affirming that central banks remain responsible for price stability regardless of globalization, without advocating a specific policy direction.",
+  "quote": "such developments do not relieve central banks of their responsibility for maintaining price and economic stability.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7132,
+  "output_tokens": 134,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.00799
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

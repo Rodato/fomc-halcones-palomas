@@ -1,0 +1,33 @@
+{
+ "id": "clarida20201019a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-1.5",
+  "mp_share": 40,
+  "rationale": "The speaker emphasizes commitment to maintaining low rates and asset purchases until maximum employment and inflation overshoot are achieved, stressing continued need for monetary accommodation given elevated unemployment and below-target inflation.",
+  "quote": "additional support from monetary—and likely fiscal—policy will be needed",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 3720,
+  "output_tokens": 135,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.004583
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "bernanke20090821a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 10,
+  "rationale": "This is primarily a retrospective narrative of the financial crisis, policy responses, and panic dynamics with recommendations for regulatory reform, rather than an articulation of a current monetary policy stance or forward-looking rate path.",
+  "quote": "The Federal Reserve expended the remaining ammunition in the traditional arsenal of monetary policy, bringing the federal funds rate down, in steps, to a target range of 0 to 25 basis points by mid-December of last year.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 11748,
+  "output_tokens": 183,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.012851
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

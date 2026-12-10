@@ -1,0 +1,33 @@
+{
+ "id": "yellen20171107a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This is a ceremonial award acceptance speech focused on ethics in government and biography of Paul Douglas, with no discussion of monetary policy stance or outlook.",
+  "quote": "The Federal Reserve's very effectiveness in setting monetary policy depends on the public's assured confidence that we act only in its interest.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 1643,
+  "output_tokens": 136,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.002511
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

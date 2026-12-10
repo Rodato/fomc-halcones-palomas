@@ -1,0 +1,33 @@
+{
+ "id": "powell20170601a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 70,
+  "rationale": "The speaker frames the economy as near full employment with inflation gradually moving toward target, and advocates continuing gradual rate hikes and starting balance sheet runoff later in the year, while stressing patience given inflation's slow return to target.",
+  "quote": "The healthy state of our economy and favorable outlook suggest that the FOMC should continue the process of normalizing monetary policy.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8707,
+  "output_tokens": 151,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.00965
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "yellen20110411a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-1",
+  "mp_share": 65,
+  "rationale": "The speaker explicitly argues accommodative policy remains appropriate given elevated unemployment and subdued underlying inflation, with firming warranted only if inflation expectations become unanchored—a clear dovish lean with conditional hawkish hedging.",
+  "quote": "An accommodative monetary policy continues to be appropriate because unemployment remains elevated, and, even now, measures of underlying inflation are somewhat below the levels that FOMC participants judge to be consistent... with our statutory mandate.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 9199,
+  "output_tokens": 193,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.010352
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

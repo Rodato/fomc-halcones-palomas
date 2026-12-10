@@ -1,0 +1,33 @@
+{
+ "id": "quarles20180226a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 30,
+  "rationale": "The speaker expresses a clear policy-continuation stance—gradual rate increases to normalize accommodative policy—framed as appropriate given a strengthening economy, with upside risks to growth potentially warranting further tightening.",
+  "quote": "I anticipate that further gradual increases in the policy rate will be appropriate to both sustain a healthy labor market and stabilize inflation around our 2 percent objective.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7688,
+  "output_tokens": 161,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.008681
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

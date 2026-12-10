@@ -1,0 +1,33 @@
+{
+ "id": "clarida20190530a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 65,
+  "rationale": "Clarida describes a balanced economy near both mandates, emphasizes patience and data dependence, and notes the current rate as appropriate while flagging that soft inflation could warrant a response if persistent, reflecting genuine two-sidedness.",
+  "quote": "This judgment aligns with some private-sector forecasts, which now project PCE inflation to return to 2 percent by 2020. However, if the incoming data were to show a persistent shortfall in inflation below our 2 percent objective... then these are developments that the Committee would take into account in assessing the appropriate stance for monetary policy.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 10115,
+  "output_tokens": 218,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.011393
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "powell20220321a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "2.5",
+  "mp_share": 80,
+  "rationale": "Powell explicitly calls for expeditious, ongoing rate increases possibly exceeding 25bp per meeting, balance sheet runoff, and willingness to move beyond neutral into restrictive territory to combat too-high inflation.",
+  "quote": "There is an obvious need to move expeditiously to return the stance of monetary policy to a more neutral level, and then to move to more restrictive levels if that is what is required to restore price stability.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 5469,
+  "output_tokens": 172,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.006517
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

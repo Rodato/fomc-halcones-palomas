@@ -1,0 +1,33 @@
+{
+ "id": "bernanke20091008a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-1",
+  "mp_share": 25,
+  "rationale": "The speech is primarily a technical explanation of the Fed's balance sheet and crisis tools, but explicitly states accommodative policy will remain warranted for an extended period while only describing (not advocating immediate use of) exit tools, indicating a continued dovish/accommodative stance for now.",
+  "quote": "My colleagues at the Federal Reserve and I believe that accommodative policies will likely be warranted for an extended period.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 10566,
+  "output_tokens": 167,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.011589
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "bernanke20100616a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This speech is entirely about financial regulatory reform, supervision, and the Squam Lake Report recommendations, with no discussion of the stance or outlook of monetary policy.",
+  "quote": "The Squam Lake Report--the centerpiece of this conference--is a valuable contribution to the ongoing analysis of the causes of the financial crisis and the appropriate policy responses.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 5472,
+  "output_tokens": 156,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.00644
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

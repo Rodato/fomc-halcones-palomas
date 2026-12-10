@@ -1,0 +1,33 @@
+{
+ "id": "jefferson20250422a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 2,
+  "rationale": "This speech is an academic discussion of economic mobility and the dual mandate's relationship to it, with no discussion of current policy stance, rate path, or outlook.",
+  "quote": "economic mobility is not part of the Federal Reserve's mandate, and our monetary policy tools are blunt instruments for affecting economic mobility.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 5846,
+  "output_tokens": 139,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.006729
+ },
+ "fecha_lectura": "2026-12-09T20:51:27"
+}

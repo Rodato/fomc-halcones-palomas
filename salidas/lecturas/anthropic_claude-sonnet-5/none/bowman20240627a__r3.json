@@ -1,0 +1,33 @@
+{
+ "id": "bowman20240627a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1.5",
+  "mp_share": 35,
+  "rationale": "Bowman emphasizes persistent inflation risks, says policy must remain restrictive, that it's not yet appropriate to cut rates, and that she remains willing to raise rates further if progress stalls.",
+  "quote": "we are still not yet at the point where it is appropriate to lower the policy rate, and I continue to see a number of upside risks to inflation.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 6369,
+  "output_tokens": 145,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.007282
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

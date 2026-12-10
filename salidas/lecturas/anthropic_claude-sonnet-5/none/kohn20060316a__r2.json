@@ -1,0 +1,33 @@
+{
+ "id": "kohn20060316a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 15,
+  "rationale": "This is an academic/theoretical speech on whether central banks should use monetary policy to counter asset bubbles, arguing against both automatic tightening and automatic easing in response to asset prices, without advocating a specific current policy direction for rates.",
+  "quote": "If we can identify bubbles quickly and accurately, are reasonably confident that tighter policy would materially check their expansion, and believe that severe market corrections have significant non-linear adverse effects on the economy, then extra action may well be merited. But if even one of these tough conditions is not met, then extra action would be more likely to lead to worse macroeconomic performance over time.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8603,
+  "output_tokens": 232,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009951
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

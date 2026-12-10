@@ -1,0 +1,33 @@
+{
+ "id": "kohn20081208a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-2",
+  "mp_share": 25,
+  "rationale": "While largely about bank regulation and financial stability facilities, the speech describes an aggressive easing-oriented policy stance including large-scale MBS/GSE debt purchases and liquidity facilities aimed at supporting credit flows amid a deteriorating economy, reflecting a clear dovish/accommodative orientation.",
+  "quote": "the Federal Reserve has announced that it will purchase $600billion in debt issued by the housing-related government-sponsored enterprises and in mortgage-backed securities backed by Fannie Mae, Freddie Mac, and Ginnie Mae, which could reduce funding costs for mortgages.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 2109,
+  "output_tokens": 237,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.003482
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

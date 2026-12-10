@@ -1,0 +1,33 @@
+{
+ "id": "brainard20180531a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1.5",
+  "mp_share": 65,
+  "rationale": "The speaker favors continued gradual rate increases moving policy from accommodative to neutral and modestly beyond, citing tightening labor markets, above-trend growth from fiscal stimulus, and inflation near target, though tempered by explicit gradualism and risk-watching.",
+  "quote": "Continued gradual increases in the federal funds rate are likely to be consistent with sustaining strong labor market conditions and inflation around target...This outlook suggests a policy path that moves gradually from modestly accommodative today to neutral--and, after some time, modestly beyond neutral.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7531,
+  "output_tokens": 216,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.008799
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

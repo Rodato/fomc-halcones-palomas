@@ -1,0 +1,33 @@
+{
+ "id": "powell20201006a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "-2",
+  "mp_share": 40,
+  "rationale": "The speaker argues policy risks are asymmetric with too-little support being more costly than too-much, advocates sustained accommodative policy and new flexible average inflation targeting guidance keeping rates near zero until maximum employment and inflation moderately above 2% are achieved.",
+  "quote": "The recovery will be stronger and move faster if monetary policy and fiscal policy continue to work side by side to provide support to the economy until it is clearly out of the woods.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 4229,
+  "output_tokens": 180,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.005317
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

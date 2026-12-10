@@ -1,0 +1,33 @@
+{
+ "id": "waller20220224a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "3",
+  "mp_share": 90,
+  "rationale": "Waller delivers an urgent, strongly hawkish case for rapid tightening—advocating a 100bp hike by midyear, openly favoring front-loaded 50bp moves, faster balance sheet runoff with larger caps and uncapped MBS redemptions starting as early as July, framing inflation as 'alarming' and demanding the Fed 'demonstrate the will' to fight it.",
+  "quote": "With the economy at full employment and inflation far above target, we should signal that we are moving back to neutral at a fast pace based on the performance of the economy, and a 50-basis point hike would help do that.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 6921,
+  "output_tokens": 228,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.008249
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

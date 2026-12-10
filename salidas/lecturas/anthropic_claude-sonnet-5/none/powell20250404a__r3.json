@@ -1,0 +1,33 @@
+{
+ "id": "powell20250404a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 65,
+  "rationale": "Powell-style neutral-to-slightly-hawkish stance: emphasizes two-sided risks but stresses commitment to anchoring inflation expectations amid tariff-driven price pressures while explicitly stating it's too soon to adjust policy and the Fed can 'wait for greater clarity,' implying no urgency to cut.",
+  "quote": "We are well positioned to wait for greater clarity before considering any adjustments to our policy stance.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 1667,
+  "output_tokens": 176,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.002735
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

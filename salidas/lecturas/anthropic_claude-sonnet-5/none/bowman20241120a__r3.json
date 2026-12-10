@@ -1,0 +1,33 @@
+{
+ "id": "bowman20241120a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 35,
+  "rationale": "Bowman explains her dissent against the larger September cut and continues to favor a cautious, gradual approach to lowering rates given elevated inflation and a still-strong economy, while noting the neutral rate may be close, reflecting a mild hawkish lean.",
+  "quote": "I would prefer to proceed cautiously in bringing the policy rate down to better assess how far we are from the end point, while recognizing that we have not yet achieved our inflation goal",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8284,
+  "output_tokens": 173,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009337
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

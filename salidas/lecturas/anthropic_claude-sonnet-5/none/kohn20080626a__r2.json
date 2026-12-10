@@ -1,0 +1,33 @@
+{
+ "id": "kohn20080626a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 5,
+  "rationale": "The speech is almost entirely an academic analysis of globalization and decoupling, with only a brief closing remark suggesting that where strong demand outstrips supply, restraining aggregate demand to contain inflation would be appropriate, implying mild hawkish leaning without direct U.S. policy advocacy.",
+  "quote": "actions to contain inflation by restraining aggregate demand would contribute to global price stability",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7722,
+  "output_tokens": 162,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.00872
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

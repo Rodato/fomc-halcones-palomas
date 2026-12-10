@@ -1,0 +1,33 @@
+{
+ "id": "bernanke20100203a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 10,
+  "rationale": "This is a ceremonial swearing-in address focused on gratitude, institutional independence, transparency, and regulatory reform, with no explicit stance on the direction of monetary policy.",
+  "quote": "we must continue to do all that we can to ensure that our policies are helping to guide the country's return to prosperity in an environment of price stability.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 1280,
+  "output_tokens": 140,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.002168
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

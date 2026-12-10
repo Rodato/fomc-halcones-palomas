@@ -1,0 +1,33 @@
+{
+ "id": "jefferson20230227a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 25,
+  "rationale": "The speech is mostly educational about inflation measurement, but in discussing policy risks the speaker explicitly weighs restrictiveness risk against recession risk while affirming commitment to lowering inflation to 2 percent, reflecting a mild hawkish tilt toward prioritizing disinflation.",
+  "quote": "For these reasons, I am committed to lowering inflation to our 2 percent target.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8936,
+  "output_tokens": 158,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009914
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

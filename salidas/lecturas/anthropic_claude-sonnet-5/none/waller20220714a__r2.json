@@ -1,0 +1,33 @@
+{
+ "id": "waller20220714a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "2.5",
+  "mp_share": 90,
+  "rationale": "Waller strongly advocates continued aggressive rate hikes, explicitly supporting another 75bp increase and signaling more tightening is needed until core inflation shows sustained decline, with openness to an even larger hike if data warrant.",
+  "quote": "I support another 75-basis point increase, bringing the target range for the federal funds rate to 2-1/4 to 2-1/2 percent before August.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 6538,
+  "output_tokens": 159,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.007521
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

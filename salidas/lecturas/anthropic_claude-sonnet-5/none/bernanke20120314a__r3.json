@@ -1,0 +1,33 @@
+{
+ "id": "bernanke20120314a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 2,
+  "rationale": "The speech is entirely about community bank regulation, supervision, and outreach, with no discussion of the monetary-policy stance or outlook.",
+  "quote": "Bank supervision requires a delicate balance--particularly now.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 2813,
+  "output_tokens": 100,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.003501
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

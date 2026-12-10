@@ -1,0 +1,33 @@
+{
+ "id": "kohn20080417a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 2,
+  "rationale": "This speech is almost entirely about financial stability, bank risk management, securitization, and regulatory reform, with only a passing mention of monetary policy easing as background context rather than advocacy for a policy stance.",
+  "quote": "despite considerable easing in the stance of monetary policy",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7984,
+  "output_tokens": 118,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.008762
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

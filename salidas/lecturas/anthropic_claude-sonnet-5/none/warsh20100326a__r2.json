@@ -1,0 +1,33 @@
+{
+ "id": "warsh20100326a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 20,
+  "rationale": "The speech is primarily about central bank independence and credibility, but the portions touching monetary policy stance warn against keeping policy loose too long to finance debt and resist raising inflation targets, implying mild caution about excessive accommodation without explicitly advocating immediate tightening.",
+  "quote": "governments may be tempted to influence the central bank to keep monetary policy looser longer to finance the debt and stimulate activity... Central banks must take their own counsel when deciding upon the timing and force in removing monetary policy accommodation.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 5158,
+  "output_tokens": 200,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.006346
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

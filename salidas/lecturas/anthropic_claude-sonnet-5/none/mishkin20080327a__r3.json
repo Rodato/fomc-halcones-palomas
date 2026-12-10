@@ -1,0 +1,33 @@
+{
+ "id": "mishkin20080327a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 10,
+  "rationale": "This is an academic/technical speech about inflation-targeting communication frameworks (point objectives vs. comfort zones) rather than an argument for tighter or easier current policy, with no explicit stance on the near-term U.S. policy path.",
+  "quote": "I have argued today that the science of monetary policy provides a strong rationale for framing the inflation goal in terms of a specific point objective rather than as a range or comfort zone.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 12866,
+  "output_tokens": 164,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.013874
+ },
+ "fecha_lectura": "2026-12-09T20:51:27"
+}

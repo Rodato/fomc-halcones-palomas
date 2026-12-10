@@ -1,0 +1,33 @@
+{
+ "id": "bowman20260312a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This speech is entirely about bank capital regulation reforms (Basel III, G-SIB surcharge, leverage ratio) and does not address the stance or outlook of monetary policy.",
+  "quote": "Capital requirements form the foundation of our prudential regulatory framework, and in the coming weeks we will propose rules to implement the final phase of Basel III in the United States.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 5074,
+  "output_tokens": 153,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.006027
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

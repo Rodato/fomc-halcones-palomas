@@ -1,0 +1,33 @@
+{
+ "id": "duke20090216a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 5,
+  "rationale": "The speech is almost entirely about housing/mortgage market conditions, foreclosure mitigation, and community banking, with only brief procedural mention of the FOMC and no advocacy on the stance or path of monetary policy.",
+  "quote": "Fiscal and monetary stimulus directed at improving employment conditions and federal support for housing finance will ultimately strengthen the housing market.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 10141,
+  "output_tokens": 153,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.011094
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

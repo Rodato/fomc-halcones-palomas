@@ -51,8 +51,8 @@ federalreserve.gov.
 
 ## Cómo correrlo
 
-Python 3.11, venv con `requests`, `beautifulsoup4` y `pymongo` (este último solo para leer el respaldo). La llave de OpenRouter va
-en `.env` como `OPENROUTER_API_KEY=` (no se sube).
+Python 3.11, venv con `requests`, `beautifulsoup4`, `anthropic` y `pymongo` (este último solo para leer el respaldo). Las llaves van
+en `.env` como `OPENROUTER_API_KEY=` y `ANTHROPIC_API_KEY=` (no se sube).
 
 ```bash
 .venv/bin/python scripts/scrapear_fed.py --refrescar-indice     # baja lo que falte de federalreserve.gov
@@ -61,6 +61,9 @@ en `.env` como `OPENROUTER_API_KEY=` (no se sube).
 .venv/bin/python scripts/puntuar.py --modelo anthropic/claude-sonnet-5 --lecturas 3 --ids datos/piloto_ids.txt
 .venv/bin/python scripts/comparar_furman.py --modelo anthropic/claude-sonnet-5 --ids datos/piloto_ids.txt
 .venv/bin/python scripts/tabla_modelos.py                       # todos los modelos y el consenso
+.venv/bin/python scripts/puntuar_lotes.py enviar --lecturas 3 --si  # corpus completo con Sonnet 5, lotes de Anthropic (50 %)
+.venv/bin/python scripts/puntuar_lotes.py estado                # cómo van los lotes
+.venv/bin/python scripts/puntuar_lotes.py bajar                 # guarda los resultados en el mismo caché del piloto
 ```
 
 `puntuar.py` guarda cada lectura en `salidas/lecturas/<modelo>/<razonamiento>/<id>__r<n>.json`, con el costo que reporta

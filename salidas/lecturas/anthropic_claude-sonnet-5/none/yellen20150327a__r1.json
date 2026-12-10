@@ -1,0 +1,33 @@
+{
+ "id": "yellen20150327a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 92,
+  "rationale": "Fischer signals support for a likely rate hike later in 2015 while strongly emphasizing a gradual, data-dependent path with multiple arguments (low equilibrium real rate, zero lower bound asymmetry, benefits of labor market overshoot) favoring caution, making the overall stance only mildly hawkish relative to the prevailing near-zero policy.",
+  "quote": "my FOMC colleagues and I generally anticipate that a rather gradual rise in the federal funds rate will be appropriate over the next few years",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 12949,
+  "output_tokens": 200,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.014137
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "yellen20140822a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 55,
+  "rationale": "This is Yellen's classic balanced two-sided assessment of labor market slack, acknowledging faster-than-expected improvement but still significant underutilization, with policy path explicitly data-dependent in either direction (faster or slower tightening).",
+  "quote": "if economic performance turns out to be disappointing and progress toward our goals proceeds more slowly than we expect, then the future path of interest rates likely would be more accommodative than we currently anticipate",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 11612,
+  "output_tokens": 173,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.012665
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

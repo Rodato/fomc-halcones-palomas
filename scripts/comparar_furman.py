@@ -49,8 +49,10 @@ def main():
         lecturas[x["id"]].append(x["resultado"]["score"])
         u = x.get("usage") or {}
         costo += u.get("cost") or 0
-        tok_in.append(u.get("prompt_tokens") or 0)
-        tok_out.append(u.get("completion_tokens") or 0)
+        # OpenRouter: prompt/completion_tokens · Anthropic directo (lotes): input + caché / output_tokens
+        tok_in.append(u.get("prompt_tokens") or (u.get("input_tokens") or 0) + (u.get("cache_read_input_tokens") or 0)
+                      + (u.get("cache_creation_input_tokens") or 0))
+        tok_out.append(u.get("completion_tokens") or u.get("output_tokens") or 0)
         n_lect += 1
 
     pares, na_ok, na_tot, disp, faltan = [], 0, 0, [], 0
@@ -87,7 +89,7 @@ def main():
         print(f"Dispersión entre lecturas: mediana {st.median(disp):g}, ≥1,5 en {sum(d >= 1.5 for d in disp)} de {len(disp)} discursos")
     if n_lect:
         print(f"Tokens por lectura: entrada mediana {st.median(tok_in):,.0f}, salida mediana {st.median(tok_out):,.0f}")
-        print(f"Costo real acumulado (OpenRouter): US${costo:.4f} → US${costo / n_lect:.5f} por lectura")
+        print(f"Costo real acumulado (OpenRouter y lotes de Anthropic): US${costo:.4f} → US${costo / n_lect:.5f} por lectura")
 
 
 if __name__ == "__main__":

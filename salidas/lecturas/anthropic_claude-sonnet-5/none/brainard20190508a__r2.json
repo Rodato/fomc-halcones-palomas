@@ -1,0 +1,33 @@
+{
+ "id": "brainard20190508a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 30,
+  "rationale": "The speech is a descriptive and exploratory discussion of the Fed Listens review and potential new monetary policy frameworks (make-up strategies, average inflation targeting) without advocating for tighter or easier current policy.",
+  "quote": "While such approaches sound quite appealing on their face, they have not yet been implemented in practice.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 3344,
+  "output_tokens": 134,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.004202
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

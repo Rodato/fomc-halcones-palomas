@@ -1,0 +1,33 @@
+{
+ "id": "yellen20171015a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 70,
+  "rationale": "The speaker expects continued gradual rate hikes based on a strengthening economy and below-neutral rates, despite soft inflation readings seen as temporary, reflecting a mild hawkish lean tempered by data-dependence.",
+  "quote": "additional gradual rate hikes are likely to be appropriate over the next few years to sustain the economic expansion",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 3308,
+  "output_tokens": 142,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.004206
+ },
+ "fecha_lectura": "2026-12-09T20:51:27"
+}

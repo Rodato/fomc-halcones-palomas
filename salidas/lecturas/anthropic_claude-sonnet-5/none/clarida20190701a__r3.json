@@ -1,0 +1,33 @@
+{
+ "id": "clarida20190701a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 15,
+  "rationale": "This is primarily a descriptive overview of the Fed's monetary policy framework review process, with no advocacy for tighter or easier current policy; where current conditions are discussed, they are characterized as balanced (labor market near full employment, inflation near target).",
+  "quote": "The unemployment rate is near a 50-year low, and inflation is running close to our 2 percent objective.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 14882,
+  "output_tokens": 151,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.015825
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

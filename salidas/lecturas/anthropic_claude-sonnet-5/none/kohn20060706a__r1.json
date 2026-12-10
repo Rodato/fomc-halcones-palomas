@@ -1,0 +1,33 @@
+{
+ "id": "kohn20060706a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 5,
+  "rationale": "This speech is an academic discussion of globalization's effects on inflation and global imbalances, explicitly deferring current policy outlook commentary to the Chairman, with no advocacy on the current stance of U.S. monetary policy.",
+  "quote": "Chairman Bernanke, in his congressional testimony later this month, will address the immediate outlook for activity and prices in the United States and the global economy more generally, and the recent conduct of monetary policy.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7354,
+  "output_tokens": 173,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.008407
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

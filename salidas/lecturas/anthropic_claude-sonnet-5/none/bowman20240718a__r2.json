@@ -1,0 +1,33 @@
+{
+ "id": "bowman20240718a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 2,
+  "rationale": "This speech is entirely about bank supervision, liquidity regulation, discount window reform, and regulatory process, with no discussion of the monetary-policy stance or interest rate outlook.",
+  "quote": "As part of the reform agenda, we must consider how to operationally enhance and optimize tools like the discount window to meet banking system liquidity needs more effectively.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8740,
+  "output_tokens": 149,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009673
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

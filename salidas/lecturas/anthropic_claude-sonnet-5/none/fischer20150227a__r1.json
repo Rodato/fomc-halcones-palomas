@@ -1,0 +1,33 @@
+{
+ "id": "fischer20150227a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 40,
+  "rationale": "The speech is primarily a technical explanation of balance sheet operations and normalization tools, but notes the anticipated start of rate hikes this year and defends the accommodative stance of asset purchases, implying a mild tilt toward moving ahead with normalization while still valuing accommodation.",
+  "quote": "the FOMC and market participants anticipate that the federal funds rate will be raised sometime this year.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 4060,
+  "output_tokens": 163,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.005063
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

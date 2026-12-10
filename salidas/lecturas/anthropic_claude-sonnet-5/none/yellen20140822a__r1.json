@@ -1,0 +1,33 @@
+{
+ "id": "yellen20140822a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 55,
+  "rationale": "This is Yellen's classic balanced two-sided presentation of labor market slack uncertainty, explicitly noting risks in both directions for the policy path and reaffirming data-dependent, non-preset policy without a clear directional lean.",
+  "quote": "if progress in the labor market continues to be more rapid than anticipated by the Committee or if inflation moves up more rapidly than anticipated, resulting in faster convergence toward our dual objectives, then increases in the federal funds rate target could come sooner than the Committee currently expects... Of course, if economic performance turns out to be disappointing... the future path of interest rates likely would be more accommodative than we currently anticipate.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 11612,
+  "output_tokens": 245,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.013025
+ },
+ "fecha_lectura": "2026-12-09T20:51:27"
+}

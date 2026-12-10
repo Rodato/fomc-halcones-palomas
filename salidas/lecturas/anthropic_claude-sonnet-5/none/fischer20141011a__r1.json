@@ -1,0 +1,33 @@
+{
+ "id": "fischer20141011a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 35,
+  "rationale": "The speech is mostly an academic/analytical discussion of international spillovers, but when addressing normalization the speaker frames tightening as conditional on the U.S. expansion strengthening and inflation moving toward 2 percent, with willingness to slow if foreign growth disappoints, indicating a mild, cautious lean toward eventual tightening rather than urgency.",
+  "quote": "the tightening of U.S. policy will begin only when the U.S. expansion has advanced far enough, in terms both of reducing the output gap and of moving the inflation rate closer to our 2percent goal.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 14249,
+  "output_tokens": 219,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.015532
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

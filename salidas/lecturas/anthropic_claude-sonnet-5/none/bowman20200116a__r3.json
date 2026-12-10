@@ -1,0 +1,33 @@
+{
+ "id": "bowman20200116a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 15,
+  "rationale": "The speaker describes a strong economy and low rates supporting housing, and notes most FOMC participants see the current rate range as likely appropriate for the year, signaling a steady, data-dependent stance rather than advocacy for further tightening or easing.",
+  "quote": "most FOMC participants see the current target range for the federal funds rate as likely to remain appropriate this year as long as incoming information remains broadly consistent with the economic outlook",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 3284,
+  "output_tokens": 167,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.004307
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

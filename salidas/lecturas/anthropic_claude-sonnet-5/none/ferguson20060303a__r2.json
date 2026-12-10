@@ -1,0 +1,33 @@
+{
+ "id": "ferguson20060303a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 15,
+  "rationale": "The speaker notes the expansion is on track and inflation moderate but flags housing and energy risks, concluding only that future policy will depend on incoming data without advocating a clear direction, with a slight hawkish note about vigilance if inflation risks materialize.",
+  "quote": "If that were to occur, the Fed would need to be particularly vigilant to ensure that inflation remained under control.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 6750,
+  "output_tokens": 153,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.007703
+ },
+ "fecha_lectura": "2026-12-09T20:51:27"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "powell20181128a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 15,
+  "rationale": "The brief monetary-policy section describes continued gradual rate hikes toward neutral, emphasizing balanced risks but leaning toward caution about not keeping rates 'too low for too long,' indicating a mild hawkish tilt; the bulk of the speech concerns financial stability monitoring rather than policy stance.",
+  "quote": "We also know that moving too slowly--keeping interest rates too low for too long--could risk other distortions in the form of higher inflation or destabilizing financial imbalances.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8111,
+  "output_tokens": 191,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009254
+ },
+ "fecha_lectura": "2026-12-09T20:51:27"
+}

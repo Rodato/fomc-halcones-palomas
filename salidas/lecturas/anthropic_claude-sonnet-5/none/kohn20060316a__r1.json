@@ -1,0 +1,33 @@
+{
+ "id": "kohn20060316a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 10,
+  "rationale": "This is an academic/theoretical speech about whether central banks should use 'extra action' (tighter policy) to lean against asset bubbles versus conventional policy, not a statement about the current stance of U.S. monetary policy.",
+  "quote": "If even one of these tough conditions is not met, then extra action would be more likely to lead to worse macroeconomic performance over time than that achievable with conventional policies.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8603,
+  "output_tokens": 157,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009576
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "powell20150209a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 20,
+  "rationale": "This speech is almost entirely about defending Fed independence and transparency against 'Audit the Fed' and related legislative proposals, with only brief, balanced commentary on monetary policy stance noting low inflation as an argument some use against raising rates, without the speaker advocating a clear policy direction.",
+  "quote": "Inflation has continued to run well below the Committee's 2 percent objective. Indeed, some argue today that low inflation should cause the Committee to hold off from raising interest rates.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8552,
+  "output_tokens": 186,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.00967
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

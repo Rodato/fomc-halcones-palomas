@@ -1,0 +1,33 @@
+{
+ "id": "powell20170623a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This speech focuses entirely on central clearing, CCP liquidity risk, financial market infrastructure regulation, and does not address the stance or outlook of monetary policy.",
+  "quote": "Liquidity is also a crucial concern in central clearing, and while regulatory reforms have done much to strengthen both CCPs and their clearing members, we should continue to make progress in creating a more robust and efficient system.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8524,
+  "output_tokens": 160,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009512
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

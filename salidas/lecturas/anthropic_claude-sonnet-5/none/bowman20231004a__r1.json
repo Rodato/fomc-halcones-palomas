@@ -1,0 +1,33 @@
+{
+ "id": "bowman20231004a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This speech is entirely about bank regulatory policy, community banking research, merger/M&A review frameworks, and deposit insurance reform, with no discussion of monetary policy stance, interest rates, or the economic outlook relevant to the Fed's policy rate.",
+  "quote": "Research, data, and analysis are essential to thoughtful bank regulatory reform.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 9181,
+  "output_tokens": 147,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.010104
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "clarida20190530a",
+ "lectura": 3,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 65,
+  "rationale": "Clarida describes current policy as appropriate and 'patient,' balancing views that recent soft inflation is likely transitory against openness to easing if a persistent inflation shortfall or downside risks materialize, reflecting a genuinely two-sided stance.",
+  "quote": "However, if the incoming data were to show a persistent shortfall in inflation below our 2 percent objective or were it to indicate that global economic and financial developments present a material downside risk to our baseline outlook, then these are developments that the Committee would take into account in assessing the appropriate stance for monetary policy.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 10115,
+  "output_tokens": 213,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.011368
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

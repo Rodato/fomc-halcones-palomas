@@ -1,0 +1,33 @@
+{
+ "id": "kohn20100129a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0.5",
+  "mp_share": 20,
+  "rationale": "The speaker acknowledges rates will eventually rise as recovery takes hold but reiterates the FOMC's current stance of exceptionally low rates for an extended period, offering a mild forward-looking hawkish tilt without urgency, while most content focuses on interest rate risk management rather than advocating a policy path.",
+  "quote": "it is obvious that as the economic recovery gains traction, it will be appropriate at some point for the FOMC to raise rates",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 5278,
+  "output_tokens": 177,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.006351
+ },
+ "fecha_lectura": "2026-12-09T20:51:27"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "yellen20170328a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This speech is entirely about CRA, workforce development programs, and community development initiatives, with explicit note that these issues are addressed through targeted programs 'rather than...through monetary policy,' containing no discussion of the monetary policy stance or outlook.",
+  "quote": "Fortunately, programs such as the ones I have highlighted today can help address these challenges in more targeted ways than the Federal Reserve is equipped to do through monetary policy.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 8466,
+  "output_tokens": 172,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.009514
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

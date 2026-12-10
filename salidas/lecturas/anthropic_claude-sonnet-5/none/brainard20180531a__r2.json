@@ -1,0 +1,33 @@
+{
+ "id": "brainard20180531a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "1",
+  "mp_share": 55,
+  "rationale": "The speaker advocates continued gradual rate increases toward and modestly beyond neutral given tightening labor markets, above-trend growth from fiscal stimulus, and inflation approaching target, while acknowledging downside risks abroad and a gradual pace to allow inflation re-anchoring.",
+  "quote": "Continued gradual increases in the federal funds rate are likely to be consistent with sustaining strong labor market conditions and inflation around target...moves gradually from modestly accommodative today to neutral--and, after some time, modestly beyond neutral.",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 7531,
+  "output_tokens": 209,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.008764
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

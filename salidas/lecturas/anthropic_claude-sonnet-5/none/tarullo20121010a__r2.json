@@ -1,0 +1,33 @@
+{
+ "id": "tarullo20121010a",
+ "lectura": 2,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "NA",
+  "mp_share": 0,
+  "rationale": "This speech is entirely about financial stability regulation under Dodd-Frank (FSOC, capital surcharges, merger review, shadow banking) and contains no discussion of the current monetary policy stance, interest rates, or the Fed's policy outlook.",
+  "quote": "My remarks this afternoon address some aspects of the job of creating a financial stability regulatory system in light of these features of Dodd-Frank",
+  "low_confidence": false
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 21217,
+  "output_tokens": 162,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.022215
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "clarida20190701a",
+ "lectura": 1,
+ "modelo": "anthropic/claude-sonnet-5",
+ "modelo_servido": "claude-sonnet-5",
+ "proveedor": "Anthropic, lote msgbatch_01PEKQUiyfXCZL7RJc9Y3vjF",
+ "razonamiento": "none",
+ "resultado": {
+  "score": "0",
+  "mp_share": 25,
+  "rationale": "This is a largely descriptive, academic discussion of the Fed's framework review process, methodology, and research questions rather than an advocacy for any particular policy direction, with current conditions described neutrally as near full employment and 2 percent inflation.",
+  "quote": "The fact that the Federal Reserve is conducting this review does not suggest that we are dissatisfied with the existing policy framework.",
+  "low_confidence": true
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1883,
+  "inference_geo": "global",
+  "input_tokens": 14882,
+  "output_tokens": 152,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "speed": "standard",
+  "cost": 0.01583
+ },
+ "fecha_lectura": "2026-12-09T20:51:28"
+}
