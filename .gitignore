@@ -4,8 +4,9 @@
 __pycache__/
 .DS_Store
 
-# Respaldo crudo de Atlas (trae las metáforas del paper sin publicar; el texto ya va en corpus_board.jsonl)
-datos/backup_atlas_*/
+# Datos y resultados: viven en Drive («Metáforas Económicas / FOMC halcones y palomas»), no en el repo
+datos/
+salidas/
 
 # Logs de corridas
 salidas/logs/

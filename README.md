@@ -9,6 +9,13 @@ intervención tres veces, a ciegas y por separado, y la ubica en una escala de *
 habla de política monetaria. Su base arranca en septiembre de 2022. Aquí se aplica el mismo prompt, literal, a todos los
 discursos del Board desde 2006, para comparar Bernanke y la crisis de 2008, el primer gobierno de Trump, el de Biden y el segundo de Trump.
 
+## Datos y resultados: en Drive, no en el repo
+
+Este repo trae solo el código y el prompt. El corpus, el cruce con Furman, la copia de su `data.js` y todas las lecturas
+de los modelos viven en el Drive del proyecto, en la carpeta «Metáforas Económicas / FOMC halcones y palomas», con la
+misma estructura: `datos/` y `salidas/`. Para correr los scripts, copia esas dos carpetas en la raíz del repo (están en
+`.gitignore`). Los commits anteriores al 2026-12-09 todavía los incluyen.
+
 ## Corpus
 
 `datos/corpus/corpus_board.jsonl`: **1.357 discursos de 25 miembros del Board**, del 18-ene-2006 al 25-nov-2026, todos de
